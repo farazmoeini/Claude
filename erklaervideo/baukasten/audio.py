@@ -188,14 +188,19 @@ def lade_audio(pfad):
 
 
 def schreibe_wav(pfad, daten):
-    x = np.clip(daten, -1, 1)
+    schreibe_wav_sr(pfad, daten, SR, kanaele=2)
+
+
+def schreibe_wav_sr(pfad, daten, sr, kanaele=1):
+    x = np.clip(np.asarray(daten, dtype=np.float64), -1, 1)
     pcm = (x * 32767).astype("<i2")
-    stereo = np.repeat(pcm[:, None], 2, axis=1)
+    if kanaele == 2:
+        pcm = np.repeat(pcm[:, None], 2, axis=1)
     with wave.open(str(pfad), "wb") as w:
-        w.setnchannels(2)
+        w.setnchannels(kanaele)
         w.setsampwidth(2)
-        w.setframerate(SR)
-        w.writeframes(stereo.tobytes())
+        w.setframerate(sr)
+        w.writeframes(pcm.tobytes())
 
 
 def abmischen(dauer, stimme=None, stimme_start=0.0, musik_spur=None, musik_lautstaerke=0.22, effekte=()):

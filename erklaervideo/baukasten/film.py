@@ -43,15 +43,21 @@ class Szene:
     uebergang: str = "wisch"
     uebergang_dauer: float = 0.4
     start: float = 0.0
+    stimme: object = None        # Sprach-Samples (44.1 kHz) dieser Szene
+    sprech_dauer: float = 0.0
+    feste_dauer: object = None
 
 
 class Film:
     def __init__(self, name, format="9:16", fps=30, musik="beat", musik_lautstaerke=0.22,
                  stimme=None, stimme_start=0.3, untertitel=True, ausgabe=None, kamera_drift=True,
-                 hintergrund="papier"):
+                 hintergrund="papier", sprecher=None, tempo=1.0, pause_vor=0.35, pause_nach=0.6):
         """
+        format      "9:16" (Shorts), "16:9" (YouTube), "1:1"
         musik       "beat", "ruhig", "spannung" oder None
-        stimme      Pfad zur Sprechtext-Aufnahme (wav/mp3) oder None
+        sprecher    Kokoro-Stimme, z. B. "am_fenrir": jede Szene spricht ihren text=;
+                    Szenen ohne dauer= dauern dann genau so lange wie ihr Sprechtext
+        stimme      stattdessen eine fertige Aufnahme für den ganzen Film (wav/mp3) oder None
         untertitel  True = Szenen-Texte unten einblenden
         """
         self.name = name
@@ -69,23 +75,35 @@ class Film:
         self.ausgabe = Path(ausgabe) if ausgabe else basis / "ausgabe"
         if self.stimme and not Path(self.stimme).is_absolute():
             self.stimme = basis / self.stimme
+        self.sprecher = sprecher
+        self.tempo = tempo
+        self.pause_vor, self.pause_nach = pause_vor, pause_nach
+        self._bereit = False
         self.szenen = []
         self.toene_global = []
         self.wackler = []
         self._untertitel = None
 
     # ------------------------------------------------------------ Aufbau
-    def szene(self, dauer, text=None, toene=(), kamera=None, uebergang="wisch", uebergang_dauer=0.4):
-        """Decorator für eine Szene. Die Funktion bekommt (b, t): Bild und Sekunden seit Szenenstart.
+    def szene(self, dauer=None, text=None, toene=(), kamera=None, uebergang="wisch", uebergang_dauer=0.4):
+        """Decorator für eine Szene. Die Funktion bekommt (b, t): Bild und Sekunden seit Szenenstart –
+        oder (b, t, s): dann ist s.dauer die (ggf. automatisch berechnete) Szenenlänge.
+
+        dauer     Sekunden; None = so lang wie der gesprochene text (nur mit sprecher=)
 
         toene     [(sekunde_in_szene, "name"), (sek, "name", lautstaerke), ...]
         kamera    (zoom_start, zoom_ende) oder dict(zoom=(a, b), ziel=(x, y))
         uebergang "wisch", "blende", "zoom" oder None (harter Schnitt)
         """
         def deko(fn):
-            start = sum(s.dauer for s in self.szenen)
-            self.szenen.append(Szene(fn.__name__, dauer, fn, text, list(toene), kamera,
-                                     uebergang if self.szenen else None, uebergang_dauer, start))
+            import inspect
+            zeichne = fn
+            if len(inspect.signature(fn).parameters) < 3:
+                zeichne = lambda b, t, s, _f=fn: _f(b, t)  # noqa: E731
+            self.szenen.append(Szene(fn.__name__, dauer or 0.0, zeichne, text, list(toene), kamera,
+                                     uebergang if self.szenen else None, uebergang_dauer, 0.0,
+                                     feste_dauer=dauer))
+            self._bereit = False
             return fn
         return deko
 
@@ -101,12 +119,33 @@ class Film:
         """Eigene Untertitel statt der Szenen-Texte: [(start, ende, "Text"), ...]."""
         self._untertitel = list(liste)
 
+    def _vorbereiten(self):
+        """Stimmen erzeugen (Kokoro, mit Cache), Szenenlängen und Startzeiten festlegen."""
+        if self._bereit:
+            return
+        start = 0.0
+        for n, s in enumerate(self.szenen, 1):
+            if self.sprecher and s.text and s.stimme is None:
+                from .stimme import sprich
+                print(f"  Stimme Szene {n}/{len(self.szenen)} ({s.name}) …", flush=True)
+                s.stimme = audio.lade_audio(sprich(s.text, self.sprecher, self.tempo, self.ausgabe / "stimme_cache"))
+                s.sprech_dauer = len(s.stimme) / audio.SR
+            noetig = self.pause_vor + s.sprech_dauer + self.pause_nach if s.stimme is not None else 0.0
+            if s.feste_dauer is None and not noetig:
+                raise ValueError(f"Szene „{s.name}“ braucht dauer= (oder text= mit sprecher=)")
+            s.dauer = max(s.feste_dauer or 0.0, noetig)
+            s.start = start
+            start += s.dauer
+        self._bereit = True
+
     @property
     def dauer(self):
+        self._vorbereiten()
         return sum(s.dauer for s in self.szenen)
 
     # ------------------------------------------------------------ Bild
     def _finde(self, t):
+        self._vorbereiten()
         for i, s in enumerate(self.szenen):
             if t < s.start + s.dauer or i == len(self.szenen) - 1:
                 return i, t - s.start
@@ -119,7 +158,7 @@ class Film:
     def _szene_bild(self, i, lt, q, t_global):
         s = self.szenen[i]
         b = Bild(self.B, self.H, QUALITAET[q]["skala"], self.hintergrund)
-        s.zeichne(b, lt)
+        s.zeichne(b, lt, s)
         img = b.ergebnis(*self._ausgabe_groesse(q))
         return self._kamera(img, s, lt, t_global)
 
@@ -173,10 +212,14 @@ class Film:
         for s in self.szenen:
             if not s.text:
                 continue
-            stuecke = _zerlege(s.text)
+            stuecke = _zerlege(s.text, 44 if self.H > self.B else 72)
             gesamt = sum(len(x) for x in stuecke)
-            t = s.start + 0.15
-            verfuegbar = s.dauer - 0.25
+            if s.stimme is not None:   # Untertitel laufen mit der Stimme mit
+                t = s.start + self.pause_vor
+                verfuegbar = s.sprech_dauer + 0.2
+            else:
+                t = s.start + 0.15
+                verfuegbar = s.dauer - 0.25
             for x in stuecke:
                 d = verfuegbar * len(x) / gesamt
                 liste.append((t, t + d, x))
@@ -197,6 +240,7 @@ class Film:
 
     # ------------------------------------------------------------ Ton
     def tonspur(self):
+        self._vorbereiten()
         effekte = []
         for s in self.szenen:
             for eintrag in s.toene:
@@ -206,14 +250,20 @@ class Film:
                 effekte.append((max(0, s.start - 0.15), audio.wusch(), 1.0))
         for bei, name, laut, par in self.toene_global:
             effekte.append((bei, audio.effekt(name, **par), laut))
-        stimme = None
-        if self.stimme:
+        stimme, stimme_start = None, self.stimme_start
+        if any(s.stimme is not None for s in self.szenen):
+            stimme = np.zeros(int(self.dauer * audio.SR) + 1, dtype=np.float32)
+            stimme_start = 0.0
+            for s in self.szenen:
+                if s.stimme is not None:
+                    audio._setze(stimme, s.stimme, s.start + self.pause_vor)
+        elif self.stimme:
             stimme = audio.lade_audio(self.stimme)
             ende = self.stimme_start + len(stimme) / audio.SR
             if ende > self.dauer:
                 print(f"Achtung: Stimme ({ende:.1f} s) ist länger als der Film ({self.dauer:.1f} s).")
         musik = audio.musik(self.dauer, self.musik) if self.musik else None
-        return audio.abmischen(self.dauer, stimme, self.stimme_start, musik, self.musik_lautstaerke, effekte)
+        return audio.abmischen(self.dauer, stimme, stimme_start, musik, self.musik_lautstaerke, effekte)
 
     # ------------------------------------------------------------ Ausgabe
     def vorschau(self, anzahl=12, zeiten=None, spalten=6, pfad=None):

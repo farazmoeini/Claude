@@ -1,6 +1,6 @@
 ---
 name: erklaervideo
-description: Erklärvideos (Shorts/Reels, 9:16) mit dem Strichmännchen-Forscher aus dem Baukasten in erklaervideo/ erstellen. Verwenden, wenn der Nutzer ein Erklär-, Wissens- oder Animationsvideo möchte, z. B. „Mach ein Video über Vulkane“, „Erklärvideo zu Regenbogen“ oder „neue Version vom Himmel-Video“.
+description: Englische Erklärvideos (YouTube 16:9, auch über 10 Min., oder Shorts 9:16) mit dem Strichmännchen-Forscher und Kokoro-Stimme „am_fenrir“ aus dem Baukasten in erklaervideo/ erstellen. Verwenden, wenn der Nutzer ein Erklär-, Wissens- oder Animationsvideo möchte, z. B. „Mach ein Video über Vulkane“, „Erklärvideo zu Regenbogen“ oder „neue Version vom Himmel-Video“.
 ---
 
 # Erklärvideo mit dem Baukasten
@@ -13,9 +13,23 @@ Skript in `erklaervideo/beispiele/<thema>.py` mit meist 50–100 Zeilen.
 `erklaervideo/beispiele/vulkan.py` als Vorlage reichen. Erst bei einem Fehler gezielt mit grep
 in die betroffene Funktion schauen.
 
+## Vorgaben des Nutzers (immer)
+
+- **Sprache Englisch**: Sprechtext, Untertitel, eingeblendete Texte. Mit dem Nutzer weiter Deutsch reden.
+- **Stimme Kokoro `am_fenrir`** (Mann, US, tief): `Film(..., sprecher="am_fenrir")`.
+- **Querformat für YouTube**, `format="16:9"`, Länge **über 10 Minuten**, z. B. Geschichte.
+  Shorts (9:16) nur auf ausdrücklichen Wunsch.
+- Lange Videos: 60–120 Szenen, eine Szene ist ein bis drei Sätze Sprechtext. Szenen **ohne `dauer=`**
+  dauern automatisch so lange wie ihr gesprochener `text=`. Wenn die Zeichenfunktion die Länge braucht,
+  bekommt sie drei Parameter: `def szene(b, t, s)` mit `s.dauer`.
+- Vor dem Bauen den Sprechtext (Englisch) dem Nutzer zur Freigabe zeigen.
+- Rechenzeit ≈ 6 s pro Videosekunde, also etwa 1 Stunde für 10 Minuten. Final-Render im Hintergrund starten.
+- Kokoro braucht `pip install kokoro-onnx`. Modell (~330 MB) lädt beim ersten Mal von huggingface.co
+  nach `erklaervideo/modelle/` (nicht committen). Probe: `python -m baukasten.stimme "Hello." probe.wav`.
+
 ## Ablauf
 
-1. Sprechtext klären: Thema, Länge (Standard 25–35 s), Stimme (Aufnahme vorhanden?).
+1. Sprechtext klären: Thema, Länge, Szenenliste.
 2. 3–6 Szenen planen. Eine Szene ist eine Aussage. Die Figur **führt das Experiment selbst vor**
    und wird von den Effekten getroffen.
 3. `beispiele/vulkan.py` nach `beispiele/<thema>.py` kopieren, Szenen schreiben.
@@ -45,14 +59,14 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from baukasten import *
 
-film = Film("thema", musik="beat", stimme=None)   # stimme="sprechtext.wav"; musik "beat"|"ruhig"|"spannung"|None
-BODEN = 1420                                       # Bild: 1080 breit x 1920 hoch, (0,0) oben links
+film = Film("thema", format="16:9", sprecher="am_fenrir", musik="ruhig")   # musik "beat"|"ruhig"|"spannung"|None
+BODEN = 900                                        # 16:9: 1920 breit x 1080 hoch; 9:16: 1080 x 1920; (0,0) oben links
 
-@film.szene(dauer=5, text="Untertitel = Sprechtext der Szene.", toene=[(1.0, "pop"), (2.0, "treffer", 0.8)],
+@film.szene(text="Spoken text of this scene, also used as subtitles.", toene=[(1.0, "pop"), (2.0, "treffer", 0.8)],
             kamera=None, uebergang="wisch")        # uebergang: "wisch" | "blende" | "zoom" | None
 def szene1(b, t):                                  # t = Sekunden seit Szenenstart
     himmel(b, "tag"); boden(b, BODEN)
-    figur(b, 540, BODEN, pose="staunen", t=t, groesse=520, brille="augen")
+    figur(b, 960, BODEN, pose="staunen", t=t, groesse=380, brille="augen")
 
 if __name__ == "__main__":
     film.start()                                   # --vorschau [N] | --bild SEK… | --entwurf | (ohne) final
@@ -99,7 +113,8 @@ fels, lava, himmel_*, abend_*, nacht_* – oder ein RGB-Tupel.
 
 ## Stimme
 
-Aufnahme vorhanden: `Film(..., stimme="pfad.wav")`. Szenendauern so wählen, dass sie zur Aufnahme
+Standard: `sprecher="am_fenrir"` (Kokoro, mit Cache in `ausgabe/stimme_cache/`, gleicher Text wird nicht neu berechnet).
+Andere Kokoro-Stimmen stehen in `baukasten/stimme.py` (STIMMEN). Fertige Aufnahme für den ganzen Film: `Film(..., stimme="pfad.wav")`. Szenendauern so wählen, dass sie zur Aufnahme
 passen (`ffprobe` zeigt die Länge). Chatterbox (Stimme „B1“) läuft nur lokal auf dem PC des Nutzers:
 `python -m baukasten.stimme "Text" sprechtext.wav --referenz B1.wav --sprache de`. In der Cloud ohne
 Aufnahme läuft das Video mit `stimme=None`, also mit Untertiteln, Musik und Effekten.

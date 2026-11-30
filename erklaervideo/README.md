@@ -1,6 +1,6 @@
 # Erklärvideo-Baukasten
 
-Kurze Erklärvideos (Hochformat 9:16, Shorts/Reels/TikTok) mit dem
+Englische Erklärvideos (YouTube 16:9, auch über 10 Minuten, oder Shorts 9:16) mit dem
 Strichmännchen-Forscher. Er hat eine Brille als Erkennungszeichen und führt die
 Experimente selbst vor. Ein neues Video braucht nur noch die Szenen, meist 50 bis 100 Zeilen.
 Figur, Hintergründe, Effekte, Untertitel, Soundeffekte, Musik, Kamera und
@@ -65,6 +65,9 @@ Koordinaten: 1080 breit × 1920 hoch, (0, 0) ist oben links. Die Liste aller Bau
 
 ## Stimme
 
+- **Kokoro (Standard, Stimme „am_fenrir“):** `Film(..., sprecher="am_fenrir")`. Jede Szene spricht ihren
+  `text=`, und Szenen ohne `dauer=` dauern genau so lange wie der Text. Beim ersten Mal lädt das Modell
+  (~330 MB) von huggingface.co nach `modelle/`. Probe: `python -m baukasten.stimme "Hello." probe.wav`
 - **Fertige Aufnahme:** `Film(..., stimme="sprechtext.wav")`. Jedes Format, das ffmpeg liest,
   funktioniert. Die Musik wird automatisch leiser, solange gesprochen wird.
 - **Chatterbox lokal** (eigene Stimme, z. B. „B1“): einmalig `python -m pip install chatterbox-tts`,
