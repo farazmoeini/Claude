@@ -85,6 +85,7 @@ Weitere `Film`-Methoden: `film.ton("ding", bei=SEK)` (absolute Zeit), `film.wack
 - mund: laecheln, grinsen, offen, au, neutral. augen: offen, gross, zu.
 - `zucken=zuck(t, TREFFER)` mit der Liste der Trefferzeiten; `zuck_von` 1 = Treffer von rechts.
 - `licht="orange"` leuchtet das Gesicht an.
+- `kontur="weiss"` gibt einen hellen Umriss, nötig auf dunklen Hintergründen (Nacht, Weltall).
 - Rückgabe: dict mit `kopf`, `kopf_r`, `hand_v`, `hand_h`, `werkzeug`, `augen`, `huefte`, `fuesse`. Das ist das Ziel für Lichtkugeln.
 
 **Hintergrund** – `himmel(b, "tag"|"abend"|"nacht"|"papier"|"labor"|[farben])`,

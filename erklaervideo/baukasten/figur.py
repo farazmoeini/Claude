@@ -72,7 +72,7 @@ def _plus(p, d, laenge):
 
 def figur(b, x, y, pose="stehen", t=0.0, groesse=420, blick=1, brille=None, werkzeug=None,
           zucken=0.0, zuck_von=1, licht=None, licht_staerke=1.0, mund=None, augen=None,
-          nach=None, mix=0.0, f="tinte", werkzeug_farbe="blau"):
+          nach=None, mix=0.0, f="tinte", werkzeug_farbe="blau", kontur=None):
     """Zeichnet die Figur und gibt wichtige Punkte zurück.
 
     pose      Name aus POSEN oder fertiges Pose-Dict
@@ -82,6 +82,7 @@ def figur(b, x, y, pose="stehen", t=0.0, groesse=420, blick=1, brille=None, werk
     werkzeug  None, "rolle", "prisma", "lupe", "stab"
     zucken    0..1 (siehe werkzeuge.zuck); zuck_von = Seite, von der der Treffer kommt (1 = rechts)
     licht     Farbe, mit der das Gesicht angeleuchtet wird (z. B. "orange")
+    kontur    heller Umriss für dunkle Hintergründe (z. B. "weiss" bei Nacht/Weltall)
     Rückgabe  dict mit kopf, kopf_r, hand_v, hand_h, augen, werkzeug, huefte
     """
     p = pose_daten(pose, t) if isinstance(pose, str) else dict(pose)
@@ -125,6 +126,12 @@ def figur(b, x, y, pose="stehen", t=0.0, groesse=420, blick=1, brille=None, werk
     if licht:
         b.leuchten(kopf[0], kopf[1], kopf_r * 3.2, licht, 0.55 * licht_staerke)
 
+    if kontur:
+        kw_ = lw * 2.0
+        for zug in ([schulter, ell_h, hand_h], [huefte, knie_h, fuss_h], [huefte, hals],
+                    [huefte, knie_v, fuss_v], [schulter, ell_v, hand_v]):
+            b.linie(zug, kontur, kw_)
+        b.kreis(kopf[0], kopf[1], kopf_r + lw * 0.7, fuell=kontur)
     hinten = mische_farbe(f, "weiss", 0.18)
     b.linie([schulter, ell_h, hand_h], hinten, lw)
     b.linie([huefte, knie_h, fuss_h], hinten, lw)

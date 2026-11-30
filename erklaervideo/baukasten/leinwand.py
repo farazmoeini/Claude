@@ -153,7 +153,7 @@ class Bild:
             return
         rb = groesse * 0.09 if randbreite is None else randbreite
         font = schrift(round(groesse * self.s), art)
-        sw = round(rb * self.s)
+        sw = round(rb * self.s) if rand else 0
         if drehung == 0 and alpha >= 255:
             self.d.text(self._p(x, y), txt, font=font, fill=farbe(f), anchor=anker,
                         stroke_width=sw, stroke_fill=farbe(rand) if rand else None)
