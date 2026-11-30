@@ -60,7 +60,7 @@ if __name__ == "__main__":
     film.start()
 ```
 
-Koordinaten: 1080 breit × 1920 hoch, (0, 0) ist oben links. Die Liste aller Bausteine steht in
+Koordinaten: Hochformat 1080 × 1920, Querformat (`format="16:9"`) 1920 × 1080; (0, 0) ist oben links. Die Liste aller Bausteine steht in
 `../.claude/skills/erklaervideo/SKILL.md`.
 
 ## Stimme
@@ -74,7 +74,7 @@ Koordinaten: 1080 breit × 1920 hoch, (0, 0) ist oben links. Die Liste aller Bau
   dann
 
   ```powershell
-  python -m baukasten.stimme "Warum ist der Himmel blau? ..." sprechtext.wav --referenz B1.wav --sprache de
+  python -m baukasten.stimme "Why is the sky blue? ..." sprechtext.wav --chatterbox --referenz B1.wav
   ```
 
   `--referenz` ist eine kurze Aufnahme (5–15 s) der gewünschten Stimme. Mit NVIDIA-Grafikkarte
