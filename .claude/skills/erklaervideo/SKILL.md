@@ -119,3 +119,14 @@ Andere Kokoro-Stimmen stehen in `baukasten/stimme.py` (STIMMEN). Fertige Aufnahm
 passen (`ffprobe` zeigt die Länge). Chatterbox (Stimme „B1“) läuft nur lokal auf dem PC des Nutzers:
 `python -m baukasten.stimme "Text" sprechtext.wav --referenz B1.wav --sprache de`. In der Cloud ohne
 Aufnahme läuft das Video mit `stimme=None`, also mit Untertiteln, Musik und Effekten.
+
+## Neue Stimme in Arbeit (Stand 1.12.2026, noch nicht gewählt)
+
+Ziel: menschliche **Männerstimme**, die nur dieser Kanal hat. Videos 10–60 Min., historische Themen.
+Weg: Kokoro-Mischung als Vorlage, Chatterbox (MIT, `pip install chatterbox-tts`, am besten auf dem PC des
+Nutzers mit RTX 3080; CPU ≈ 5× langsamer als Echtzeit) klont daraus die Sprechweise.
+- Mischung „eigene Stimme“: `0.5*am_liam + 0.3*am_michael + 0.2*am_onyx` (Kokoro-Stimmvektoren addieren).
+- Vorlage: diese Mischung spricht ca. 11 s Text (Kokoro, en-us) → `referenz.wav`.
+- Chatterbox: `generate(text, audio_prompt_path="referenz.wav", exaggeration=0.55, cfg_weight=0.45)`.
+- Die frühere Nutzerstimme „B1“ ist ein Chatterbox-Klon von Kokoro `am_michael`.
+- Chatterbox braucht torch 2.6 und numpy-Versionen, die mit dem Baukasten kollidieren können: in einer eigenen venv betreiben.
