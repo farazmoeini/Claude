@@ -183,6 +183,7 @@ class Film:
                 a = 22 * staerke * (1 - d / 0.45) ** 2
                 dx += a * math.sin(d * 75)
                 dy += a * math.cos(d * 61)
+        z = max(z, 1.0)                     # herauszoomen über das Bild hinaus geht nicht
         if abs(z - 1) < 1e-3 and not dx and not dy:
             return img
         f = w / self.B
