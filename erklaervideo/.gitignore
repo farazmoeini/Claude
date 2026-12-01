@@ -2,3 +2,4 @@ ausgabe/
 modelle/
 __pycache__/
 *.wav
+venv-chatterbox/

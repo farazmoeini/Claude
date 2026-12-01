@@ -110,10 +110,12 @@ def main():
     ap.add_argument("--chatterbox", action="store_true", help="Chatterbox statt Kokoro (nur lokal)")
     ap.add_argument("--referenz", help="Chatterbox: Beispielaufnahme der Wunschstimme (wav, 5–15 s)")
     ap.add_argument("--sprache", default="en")
+    ap.add_argument("--ausdruck", type=float, default=0.55, help="Chatterbox exaggeration")
+    ap.add_argument("--cfg", type=float, default=0.45, help="Chatterbox cfg_weight")
     a = ap.parse_args()
     text = Path(a.text).read_text(encoding="utf-8") if a.text.endswith(".txt") else a.text
     if a.chatterbox:
-        print("Fertig:", chatterbox(text, a.ausgabe, a.referenz, a.sprache))
+        print("Fertig:", chatterbox(text, a.ausgabe, a.referenz, a.sprache, ausdruck=a.ausdruck, cfg=a.cfg))
     else:
         from .audio import schreibe_wav_sr
         samples, sr = kokoro(text, a.stimme, a.tempo)

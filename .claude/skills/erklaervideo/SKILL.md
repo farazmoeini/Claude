@@ -130,3 +130,15 @@ Nutzers mit RTX 3080; CPU ≈ 5× langsamer als Echtzeit) klont daraus die Sprec
 - Chatterbox: `generate(text, audio_prompt_path="referenz.wav", exaggeration=0.55, cfg_weight=0.45)`.
 - Die frühere Nutzerstimme „B1“ ist ein Chatterbox-Klon von Kokoro `am_michael`.
 - Chatterbox braucht torch 2.6 und numpy-Versionen, die mit dem Baukasten kollidieren können: in einer eigenen venv betreiben.
+
+## Lokal auf dem PC des Nutzers (eingerichtet 1.12.2026)
+
+- GPU: **RTX 3060 12 GB** (nicht 3080). Chatterbox braucht ca. 4 GB VRAM, Faktor ≈ 1,6× Echtzeit
+  (10 s Sprache in 16 s, Modell laden 13 s) → 60 Min. Sprechtext ≈ 1,5–2 Std. Im Hintergrund starten.
+- venv: `erklaervideo/venv-chatterbox` (torch 2.6.0+cu124, chatterbox-tts 0.1.7, in .gitignore).
+  Baukasten und Kokoro laufen im System-Python: `py -3.12`.
+- Vorlage `erklaervideo/referenz.wav` (Mischung oben, 11 s) ist erzeugt (nicht committet, *.wav).
+- Aufruf: `venv-chatterbox\Scripts\python -m baukasten.stimme "Text" out.wav --chatterbox --referenz referenz.wav`
+  (`--ausdruck 0.55 --cfg 0.45` sind Standard).
+- **Ablage für den Nutzer: `C:\Users\moein\Videos\Erklaervideo\` (Stimmproben\, Videos\). Nichts in OneDrive
+  speichern** (Desktop und OneDrive\Dokumente werden synchronisiert).
