@@ -21,7 +21,7 @@
      "saetze": 4,
      "wdh": "3",
      "pause": 210,
-     "notiz": "Aufwärmen: 60 kg x 5, 80 kg x 2 · Back-off ca. 85 %, entfällt in Woche 4",
+     "notiz": "Aufwärmen: 60 kg x 5, 80 kg x 2 · Top-Satz RPE 8 (ca. 2 Wdh. in Reserve) · Back-off ca. 85 % · Wiedereinstieg: W3/W4 mit Werten aus W1/W2",
      "wochen": [
       [
        {
@@ -62,29 +62,37 @@
       [
        {
         "wdh": "3",
-        "kg": 112.5
+        "kg": 97.5
        },
        {
         "wdh": "3",
-        "kg": 112.5
+        "kg": 97.5
        },
        {
         "wdh": "3",
-        "kg": 112.5
+        "kg": 97.5
        },
        {
         "wdh": "5",
-        "kg": 95
+        "kg": 82.5
        }
       ],
       [
        {
         "wdh": "3",
-        "kg": 117.5
+        "kg": 105
        },
        {
         "wdh": "3",
-        "kg": 117.5
+        "kg": 105
+       },
+       {
+        "wdh": "3",
+        "kg": 105
+       },
+       {
+        "wdh": "5",
+        "kg": 90
        }
       ]
      ]
@@ -310,29 +318,29 @@
       [
        {
         "wdh": "3",
-        "kg": 95
+        "kg": 90
        },
        {
         "wdh": "3",
-        "kg": 95
+        "kg": 90
        },
        {
         "wdh": "3",
-        "kg": 95
+        "kg": 90
        }
       ],
       [
        {
         "wdh": "3",
-        "kg": 95
+        "kg": 90
        },
        {
         "wdh": "3",
-        "kg": 95
+        "kg": 90
        },
        {
         "wdh": "3",
-        "kg": 95
+        "kg": 90
        }
       ]
      ]
@@ -385,6 +393,14 @@
      "gewicht": 40
     },
     {
+     "id": "di-8",
+     "name": "Side Plank",
+     "saetze": 2,
+     "wdh": "30 Sek. pro Seite",
+     "pause": 60,
+     "notiz": "Körpergewicht"
+    },
+    {
      "id": "di-7",
      "name": "Y-Raise",
      "saetze": 2,
@@ -405,7 +421,7 @@
      "saetze": 4,
      "wdh": "3",
      "pause": 210,
-     "notiz": "Aufwärmen: 60 kg x 3, 80 kg x 2, 100 kg x 1 · Back-off entfällt in Woche 4",
+     "notiz": "Aufwärmen: 60 kg x 3, 80 kg x 2, 100 kg x 1 · Top-Satz RPE 8 (ca. 2 Wdh. in Reserve) · Back-off ca. 85 % · Wiedereinstieg: W3/W4 mit Werten aus W1/W2",
      "wochen": [
       [
        {
@@ -446,29 +462,37 @@
       [
        {
         "wdh": "3",
-        "kg": 120
+        "kg": 105
        },
        {
         "wdh": "3",
-        "kg": 120
+        "kg": 105
        },
        {
         "wdh": "3",
-        "kg": 120
+        "kg": 105
        },
        {
         "wdh": "5",
-        "kg": 102.5
+        "kg": 90
        }
       ],
       [
        {
         "wdh": "3",
-        "kg": 125
+        "kg": 115
        },
        {
         "wdh": "3",
-        "kg": 125
+        "kg": 115
+       },
+       {
+        "wdh": "3",
+        "kg": 115
+       },
+       {
+        "wdh": "5",
+        "kg": 97.5
        }
       ]
      ]
@@ -610,6 +634,15 @@
      "wdh": "10-12 pro Seite",
      "pause": 60,
      "notiz": "leicht, Kabel"
+    },
+    {
+     "id": "do-8",
+     "name": "Farmer's Walk",
+     "saetze": 3,
+     "wdh": "30-40 m",
+     "pause": 90,
+     "gewicht": 26,
+     "notiz": "pro Hand"
     }
    ]
   },
@@ -655,32 +688,33 @@
       [
        {
         "wdh": "5",
-        "kg": 92.5
+        "kg": 90
        },
        {
         "wdh": "5",
-        "kg": 92.5
+        "kg": 90
        },
        {
         "wdh": "5",
-        "kg": 92.5
+        "kg": 90
        }
       ],
       [
        {
         "wdh": "5",
-        "kg": 95
+        "kg": 90
        },
        {
         "wdh": "5",
-        "kg": 95
+        "kg": 90
        },
        {
         "wdh": "5",
-        "kg": 95
+        "kg": 90
        }
       ]
-     ]
+     ],
+     "notiz": "Mind. 48 Std. nach dem schweren Deadlift · bei Müdigkeit nur 2 Sätze, damit Montag frisch bleibt"
     },
     {
      "id": "sa-2",
@@ -688,8 +722,8 @@
      "saetze": 3,
      "wdh": "8",
      "pause": 120,
-     "gewicht": 80,
-     "notiz": "Gewicht einpendeln, Start 80 kg · Rücken gerade, Stange nah am Bein, bis knapp unter das Knie"
+     "gewicht": 75,
+     "notiz": "Start 70-80 kg, +5 kg pro Woche · Rücken gerade, Stange nah am Bein, bis knapp unter das Knie"
     },
     {
      "id": "sa-3",
@@ -770,7 +804,8 @@
         "kg": 67.5
        }
       ]
-     ]
+     ],
+     "notiz": "Zwickt die Schulter bei vier Bench-Tagen: weglassen"
     },
     {
      "id": "sa-4",
@@ -846,6 +881,6 @@
   }
  ],
  "wochen": 4,
- "notiz": "4-Wochen-Block. Ziele nach 16 Wochen: Bench 108-110, Kniebeuge 135-140, Deadlift 145-150 kg. Pausen: schwer 3-4 Min., Volumen 2-3 Min., Hilfsübungen 60-90 Sek.",
- "version": 5
+ "notiz": "Mo, Di, Do, Sa – Mi, Fr, So frei. 4-Wochen-Block. Ziele bis Test 1.4.2027: Bench 108-110, Kniebeuge 135-140, Deadlift 145-150 kg. Wiedereinstieg Beine ab 14.12.: Oberkörper läuft mit W3 und W4, Beine zwei Wochen versetzt (Werte aus W1/W2, RPE max. 8) – in der App schon in W3/W4 eingetragen. Woche 5 (28.12.-3.1.): Entlastung, ca. 10 % leichter, halbe Satzzahl, Bench-Test 90 kg bis Satzende. Danach neuer Block: +2,5 kg Bench, +5 kg Kniebeuge und Deadlift. Pausen: schwer 3-4 Min., Volumen 2-3 Min., Hilfsübungen 60-90 Sek.",
+ "version": 6
 }
