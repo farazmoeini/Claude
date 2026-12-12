@@ -2,12 +2,13 @@
   {
     "datei": "kompakt.json",
     "id": "plan-kompakt",
-    "version": 1,
+    "version": 2,
     "name": "Kompakt",
-    "beschreibung": "Mo Push · Di Pull · Do Legs · Fr Hypertrophie · Sa Power + Stabilisatoren",
+    "beschreibung": "Hypertrophie-Block 5 Wochen · Mo Push · Di Kniebeuge · Do Zug · Sa Deadlift · optional Spass-Tag · Version 2",
     "namen": [
       "Plan Kompakt"
-    ]
+    ],
+    "automatisch": true
   },
   {
     "datei": "kraft.json",

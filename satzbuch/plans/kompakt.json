@@ -2,10 +2,12 @@
  "id": "plan-kompakt",
  "name": "Kompakt",
  "quelle": "claude",
+ "version": 2,
+ "notiz": "Hypertrophie-Block 4.1.-7.2.2027 (5 Wochen). 4 feste Tage Mo, Di, Do, Sa, optional Spass-Tag Mi oder Fr. Wdh. in Reserve: W1 3, W2 2, W3 1-2, W4 1 (+1 Satz bei Isolation), W5 0-1 (Sätze wie W4). Danach direkt Kraft 2. Progression: obere Wdh.-Zahl in allen Sätzen → +2,5 kg (Kabel/Hanteln +1-2 kg). Bench, Kniebeuge, Deadlift bleiben mit Top-Satz drin, Gewichte nach dem Bench-Test anpassen. Rücken max. 2/10, bei Schmerz Übung beenden, Beinpresse statt Kniebeuge. Pausen: Top-Sätze 3-4 Min., Compounds 2-3 Min., Isolation 60-90 Sek.",
  "tage": [
   {
    "id": "mo",
-   "name": "Mo – Push",
+   "name": "Mo – Oberkörper A, Push",
    "uebungen": [
     {
      "id": "mo-1",
@@ -17,63 +19,54 @@
     },
     {
      "id": "mo-2",
-     "name": "DB Bench 15°",
+     "name": "Flat Bench Langhantel",
      "saetze": 3,
-     "wdh": "4-5",
-     "pause": 150,
-     "notiz": "pro Hantel · Aufwärmen: 20 kg x 6, 26 kg x 3 · Top-Satz 6 Wdh. geschafft: +2 kg pro Hantel",
+     "wdh": "4",
+     "pause": 210,
+     "notiz": "Aufwärmen: 40 kg x 6, 60 kg x 3, 75 kg x 1 · Smith Machine oder Spotter · Gewichte nach dem Bench-Test anpassen",
      "ziele": [
       {
-       "wdh": "4-5",
-       "kg": 34,
-       "pause": 210
+       "wdh": "4",
+       "kg": 82.5
       },
       {
-       "wdh": "8",
-       "kg": 28
+       "wdh": "4",
+       "kg": 85
       },
       {
-       "wdh": "8",
-       "kg": 28
+       "wdh": "4",
+       "kg": 87.5
       }
      ]
     },
     {
      "id": "mo-3",
-     "name": "DB Schulterdrücken sitzend",
+     "name": "Schrägbank Kurzhanteln (30°)",
      "saetze": 3,
      "wdh": "8-10",
-     "pause": 90,
-     "gewicht": 18,
-     "notiz": "18-20 kg pro Hantel · Bank 80-85° · bei 3 x 10 sauber: +2 kg pro Hantel"
+     "pause": 150,
+     "gewicht": 26,
+     "notiz": "pro Hantel"
     },
     {
      "id": "mo-4",
-     "name": "Dips mit Gewicht",
-     "saetze": 2,
-     "wdh": "6-10",
-     "pause": 90,
-     "gewicht": 25,
-     "notiz": "Zusatzgewicht"
-    },
-    {
-     "id": "mo-5",
-     "name": "Cable Fly unten nach oben",
+     "name": "Cable Fly low-to-high",
      "saetze": 2,
      "wdh": "12-15",
      "pause": 75,
      "gewicht": 15
     },
     {
-     "id": "mo-6",
-     "name": "Triceps Overhead Kabel",
-     "saetze": 2,
-     "wdh": "10-12",
-     "pause": 75,
-     "gewicht": 41
+     "id": "mo-5",
+     "name": "DB Schulterdrücken sitzend",
+     "saetze": 3,
+     "wdh": "8-10",
+     "pause": 120,
+     "gewicht": 18,
+     "notiz": "18-20 kg pro Hantel"
     },
     {
-     "id": "mo-7",
+     "id": "mo-6",
      "name": "Seitheben Kabel",
      "saetze": 3,
      "wdh": "12-15",
@@ -81,166 +74,29 @@
      "gewicht": 18
     },
     {
-     "id": "mo-8",
-     "name": "Bauch: A1 Crunch",
+     "id": "mo-7",
+     "name": "Overhead Extension Kabel",
      "saetze": 2,
      "wdh": "10-12",
-     "pause": 60,
-     "gewicht": 52
+     "pause": 75,
+     "gewicht": 41
     },
     {
-     "id": "mo-9",
-     "name": "Mobilität: Türrahmen-Dehnung",
+     "id": "mo-8",
+     "name": "Pushdown",
      "saetze": 2,
-     "wdh": "30 Sek. pro Seite",
-     "pause": 30
-    },
-    {
-     "id": "mo-10",
-     "name": "Mobilität: Brustwirbelsäule strecken",
-     "saetze": 2,
-     "wdh": "8",
-     "pause": 30
+     "wdh": "10-12",
+     "pause": 75,
+     "notiz": "Gewicht einpendeln"
     }
    ]
   },
   {
    "id": "di",
-   "name": "Di – Pull",
+   "name": "Di – Unterkörper A, Kniebeuge",
    "uebungen": [
     {
      "id": "di-1",
-     "name": "Pull-ups",
-     "saetze": 3,
-     "wdh": "4-5",
-     "pause": 120,
-     "notiz": "Zusatzgewicht · Top-Satz zuerst",
-     "ziele": [
-      {
-       "wdh": "4-5",
-       "kg": 12.5,
-       "pause": 150
-      },
-      {
-       "wdh": "5-6",
-       "kg": 10
-      },
-      {
-       "wdh": "6-7",
-       "kg": 7.5
-      }
-     ]
-    },
-    {
-     "id": "di-2",
-     "name": "Deadlift",
-     "saetze": 3,
-     "wdh": "3-4",
-     "pause": 180,
-     "notiz": "Aufwärmen: 60 kg x 3, 80 kg x 2, 100 kg x 1 · Top-Satz 4 Wdh. geschafft: +2,5-5 kg",
-     "ziele": [
-      {
-       "wdh": "3-4",
-       "kg": 120,
-       "pause": 210
-      },
-      {
-       "wdh": "5",
-       "kg": 105
-      },
-      {
-       "wdh": "5",
-       "kg": 105
-      }
-     ]
-    },
-    {
-     "id": "di-3",
-     "name": "T-Row 45°",
-     "saetze": 3,
-     "wdh": "10",
-     "pause": 90,
-     "notiz": "Pyramide",
-     "ziele": [
-      {
-       "wdh": "10",
-       "kg": 30
-      },
-      {
-       "wdh": "9",
-       "kg": 35
-      },
-      {
-       "wdh": "8",
-       "kg": 40
-      }
-     ]
-    },
-    {
-     "id": "di-4",
-     "name": "Lat Pulldown",
-     "saetze": 2,
-     "wdh": "10-12",
-     "pause": 75,
-     "gewicht": 52,
-     "notiz": "52-55 kg · Obergriff, etwas breiter als schulterbreit"
-    },
-    {
-     "id": "di-5",
-     "name": "Reverse Fly Kabel",
-     "saetze": 2,
-     "wdh": "12-15",
-     "pause": 15,
-     "gewicht": 12,
-     "notiz": "Superset mit Incline DB Curl"
-    },
-    {
-     "id": "di-6",
-     "name": "Incline DB Curl",
-     "saetze": 2,
-     "wdh": "10-12",
-     "pause": 75,
-     "gewicht": 10,
-     "notiz": "pro Hantel · Superset mit Reverse Fly"
-    },
-    {
-     "id": "di-7",
-     "name": "Biceps Hammer Kabel",
-     "saetze": 2,
-     "wdh": "8-12",
-     "pause": 75,
-     "gewicht": 41
-    },
-    {
-     "id": "di-8",
-     "name": "Bauch: Hängendes Beinheben",
-     "saetze": 2,
-     "wdh": "8-12",
-     "pause": 60,
-     "notiz": "Körpergewicht"
-    },
-    {
-     "id": "di-9",
-     "name": "Mobilität: Hang an der Klimmzugstange",
-     "saetze": 2,
-     "wdh": "20-30 Sek.",
-     "pause": 30
-    },
-    {
-     "id": "di-10",
-     "name": "Mobilität: Thoracic Rotation",
-     "saetze": 2,
-     "wdh": "8 pro Seite",
-     "pause": 30
-    }
-   ]
-  },
-  {
-   "id": "do",
-   "name": "Do – Legs",
-   "uebungen": [
-    {
-     "id": "do-1",
      "name": "Kniebeuge",
      "saetze": 4,
      "wdh": "4-5",
@@ -267,15 +123,7 @@
      ]
     },
     {
-     "id": "do-2",
-     "name": "Sitzendes Wadenheben",
-     "saetze": 2,
-     "wdh": "12-15",
-     "pause": 75,
-     "gewicht": 50
-    },
-    {
-     "id": "do-3",
+     "id": "di-2",
      "name": "Romanian Deadlift",
      "saetze": 2,
      "wdh": "8-10",
@@ -283,287 +131,299 @@
      "gewicht": 80
     },
     {
-     "id": "do-4",
+     "id": "di-3",
      "name": "Leg Extension",
-     "saetze": 2,
+     "saetze": 3,
      "wdh": "10-12",
      "pause": 75,
      "gewicht": 64
     },
     {
-     "id": "do-5",
-     "name": "Prone Leg Curl",
-     "saetze": 2,
+     "id": "di-4",
+     "name": "Leg Curl sitzend",
+     "saetze": 3,
      "wdh": "10-12",
      "pause": 75,
-     "gewicht": 41
+     "notiz": "Gewicht einpendeln"
     },
     {
-     "id": "do-6",
-     "name": "Pectoral Fly Maschine",
-     "saetze": 2,
-     "wdh": "10-12",
-     "pause": 75,
-     "gewicht": 54
-    },
-    {
-     "id": "do-7",
+     "id": "di-5",
      "name": "Stehendes Wadenheben",
      "saetze": 3,
      "wdh": "8-12",
      "pause": 75,
-     "gewicht": 70
+     "gewicht": 70,
+     "notiz": "unten 2 Sek. Pause"
     },
     {
-     "id": "do-8",
-     "name": "Mobilität: Hamstring-Dehnung",
+     "id": "di-6",
+     "name": "Hängendes Beinheben",
      "saetze": 2,
-     "wdh": "30-45 Sek. pro Seite",
-     "pause": 30
-    },
-    {
-     "id": "do-9",
-     "name": "Mobilität: Knee-to-Wall",
-     "saetze": 2,
-     "wdh": "10 pro Seite",
-     "pause": 30
-    },
-    {
-     "id": "do-10",
-     "name": "Mobilität: Hüftbeuger-Dehnung",
-     "saetze": 2,
-     "wdh": "30-45 Sek. pro Seite",
-     "pause": 30
-    },
-    {
-     "id": "do-11",
-     "name": "Mobilität: Tiefe Hocke halten",
-     "saetze": 2,
-     "wdh": "30-45 Sek.",
-     "pause": 30
+     "wdh": "8-12",
+     "pause": 60,
+     "notiz": "Körpergewicht"
     }
    ]
   },
   {
-   "id": "fr",
-   "name": "Fr – Hypertrophie",
+   "id": "do",
+   "name": "Do – Oberkörper B, Zug",
    "uebungen": [
     {
-     "id": "fr-1",
-     "name": "Pull-ups moderat",
+     "id": "do-1",
+     "name": "Pull-ups",
      "saetze": 3,
-     "wdh": "6-8",
+     "wdh": "4-5",
+     "pause": 120,
+     "notiz": "Zusatzgewicht · Top-Satz zuerst",
+     "ziele": [
+      {
+       "wdh": "4-5",
+       "kg": 12.5,
+       "pause": 150
+      },
+      {
+       "wdh": "5-6",
+       "kg": 10
+      },
+      {
+       "wdh": "6-7",
+       "kg": 7.5
+      }
+     ]
+    },
+    {
+     "id": "do-2",
+     "name": "DB Bench 15°",
+     "saetze": 3,
+     "wdh": "8-10",
+     "pause": 150,
+     "notiz": "pro Hantel",
+     "ziele": [
+      {
+       "wdh": "8-10",
+       "kg": 30
+      },
+      {
+       "wdh": "8-10",
+       "kg": 28
+      },
+      {
+       "wdh": "8-10",
+       "kg": 28
+      }
+     ]
+    },
+    {
+     "id": "do-3",
+     "name": "Cable Pullover",
+     "saetze": 3,
+     "wdh": "10-12",
      "pause": 90,
-     "gewicht": 5,
-     "notiz": "Zusatzgewicht · 2 Wdh. in Reserve · bei 3 x 8 sauber: +2,5 kg"
+     "notiz": "Gewicht einpendeln · Arme fast gestreckt, Zug aus dem Lat, oben Dehnung bewusst halten"
     },
     {
-     "id": "fr-2",
-     "name": "DB Schrägbank 30°",
-     "saetze": 3,
-     "wdh": "8-12",
-     "pause": 15,
-     "gewicht": 26,
-     "notiz": "pro Hantel · Superset mit Cable Row breit"
-    },
-    {
-     "id": "fr-3",
+     "id": "do-4",
      "name": "Cable Row breit",
      "saetze": 3,
      "wdh": "8-12",
      "pause": 90,
-     "gewicht": 59,
-     "notiz": "Superset mit DB Schrägbank"
+     "gewicht": 59
     },
     {
-     "id": "fr-4",
-     "name": "Seitheben Kabel",
-     "saetze": 3,
+     "id": "do-5",
+     "name": "Reverse Fly Kabel",
+     "saetze": 2,
      "wdh": "12-15",
      "pause": 75,
-     "gewicht": 16
+     "gewicht": 12
     },
     {
-     "id": "fr-5",
+     "id": "do-6",
      "name": "Face Pull",
-     "saetze": 3,
+     "saetze": 2,
      "wdh": "12-15",
      "pause": 75,
      "gewicht": 45
     },
     {
-     "id": "fr-6",
+     "id": "do-7",
+     "name": "Preacher Curl",
+     "saetze": 2,
+     "wdh": "10-12",
+     "pause": 15,
+     "notiz": "Gewicht einpendeln · Superset mit Pushdown"
+    },
+    {
+     "id": "do-8",
      "name": "Pushdown",
      "saetze": 2,
      "wdh": "10-12",
-     "pause": 15,
-     "gewicht": 41,
-     "notiz": "Superset mit Biceps Curl"
-    },
-    {
-     "id": "fr-7",
-     "name": "Biceps Curl",
-     "saetze": 2,
-     "wdh": "10-12",
      "pause": 75,
-     "gewicht": 10,
-     "notiz": "Superset mit Pushdown"
-    },
-    {
-     "id": "fr-8",
-     "name": "Rotation mit Gewicht",
-     "saetze": 2,
-     "wdh": "10 pro Seite",
-     "pause": 15,
-     "notiz": "Superset mit Crunch Bank · Gewicht wählen"
-    },
-    {
-     "id": "fr-9",
-     "name": "Crunch Bank mit Gewicht",
-     "saetze": 2,
-     "wdh": "10-12",
-     "pause": 60,
-     "notiz": "Superset mit Rotation · Gewicht wählen"
+     "gewicht": 41,
+     "notiz": "Superset mit Preacher Curl"
     }
    ]
   },
   {
    "id": "sa",
-   "name": "Sa – Power + Stabilisatoren",
+   "name": "Sa – Unterkörper B, Deadlift",
    "uebungen": [
     {
      "id": "sa-1",
-     "name": "Aufwärmen: Rad locker, Hüft-/Armkreisen",
-     "saetze": 1,
-     "wdh": "6 Min.",
-     "pause": 30
+     "name": "Deadlift",
+     "saetze": 3,
+     "wdh": "3-4",
+     "pause": 180,
+     "notiz": "Top-Satz + 2 Back-offs · Aufwärmen: 60 kg x 3, 80 kg x 2, 100 kg x 1 · Top-Satz 4 Wdh. geschafft: +2,5-5 kg",
+     "ziele": [
+      {
+       "wdh": "3-4",
+       "kg": 120,
+       "pause": 210
+      },
+      {
+       "wdh": "5",
+       "kg": 105
+      },
+      {
+       "wdh": "5",
+       "kg": 105
+      }
+     ]
     },
     {
      "id": "sa-2",
-     "name": "Pogos",
-     "saetze": 2,
-     "wdh": "10",
-     "pause": 75,
-     "notiz": "Körpergewicht · volle Geschwindigkeit"
+     "name": "Beinpresse tief",
+     "saetze": 3,
+     "wdh": "10-12",
+     "pause": 120,
+     "gewicht": 180,
+     "notiz": "180-200 kg"
     },
     {
      "id": "sa-3",
-     "name": "Rad-Sprint",
-     "saetze": 7,
-     "wdh": "6-10 Sek.",
-     "pause": 75,
-     "notiz": "6-8 Sprints, hoher Widerstand, maximal · alternativ Schlitten 5 x 15-20 m oder Rudergerät 6 x 10 Sek."
+     "name": "Bulgarian Split Squat",
+     "saetze": 2,
+     "wdh": "8-10 pro Seite",
+     "pause": 90,
+     "gewicht": 14,
+     "notiz": "pro Hand"
     },
     {
      "id": "sa-4",
+     "name": "Hüftstreckung 45°",
+     "saetze": 2,
+     "wdh": "10-12",
+     "pause": 75,
+     "notiz": "Körpergewicht"
+    },
+    {
+     "id": "sa-5",
+     "name": "Sitzendes Wadenheben",
+     "saetze": 3,
+     "wdh": "12-15",
+     "pause": 75,
+     "gewicht": 50
+    },
+    {
+     "id": "sa-6",
+     "name": "Crunch Maschine",
+     "saetze": 2,
+     "wdh": "12-15",
+     "pause": 60,
+     "gewicht": 40
+    }
+   ]
+  },
+  {
+   "id": "spass",
+   "name": "Mi/Fr – Spass-Tag (optional): Power + Calisthenics",
+   "uebungen": [
+    {
+     "id": "sp-1",
+     "name": "Aufwärmen: Rad locker, Pogos",
+     "saetze": 1,
+     "wdh": "6 Min. + 2 x 10 Pogos",
+     "pause": 30,
+     "notiz": "Körpergewicht"
+    },
+    {
+     "id": "sp-2",
      "name": "Box Jump",
      "saetze": 3,
      "wdh": "3",
      "pause": 75,
-     "notiz": "50-60 cm"
+     "notiz": "50-60 cm · volle Geschwindigkeit"
     },
     {
-     "id": "sa-5",
-     "name": "Standweitsprung",
-     "saetze": 3,
-     "wdh": "3",
-     "pause": 75
-    },
-    {
-     "id": "sa-6",
-     "name": "Skater Jumps (seitlich)",
-     "saetze": 3,
-     "wdh": "4 pro Seite",
-     "pause": 75
-    },
-    {
-     "id": "sa-7",
+     "id": "sp-3",
      "name": "Medizinball Brustpass (Wand)",
      "saetze": 3,
      "wdh": "5",
      "pause": 75,
      "gewicht": 4,
-     "notiz": "4-6 kg"
+     "notiz": "4-6 kg · volle Geschwindigkeit"
     },
     {
-     "id": "sa-8",
-     "name": "Medizinball Rotationswurf",
-     "saetze": 2,
-     "wdh": "5 pro Seite",
+     "id": "sp-4",
+     "name": "Klatsch-Liegestütze",
+     "saetze": 3,
+     "wdh": "4",
      "pause": 75,
-     "gewicht": 4,
-     "notiz": "4-6 kg"
+     "notiz": "Körpergewicht"
     },
     {
-     "id": "sa-9",
+     "id": "sp-5",
      "name": "Kettlebell Swing, explosiv",
      "saetze": 4,
      "wdh": "6",
      "pause": 75,
      "gewicht": 20,
-     "notiz": "20-28 kg"
+     "notiz": "20-28 kg · nur, wenn der Rücken schmerzfrei ist"
     },
     {
-     "id": "sa-10",
-     "name": "Cable External Rotation",
+     "id": "sp-6",
+     "name": "Dips",
      "saetze": 3,
-     "wdh": "12-15 pro Seite",
-     "pause": 40,
-     "notiz": "leicht, 3-5 kg · Stabilisator: 2-3 Wdh. in Reserve"
+     "wdh": "6-10",
+     "pause": 90,
+     "notiz": "Körpergewicht oder mit Zusatzgewicht"
     },
     {
-     "id": "sa-11",
-     "name": "Y-Raise (Brust auf Schrägbank)",
-     "saetze": 2,
-     "wdh": "12-15",
-     "pause": 40,
-     "gewicht": 2,
-     "notiz": "2-4 kg pro Hantel"
-    },
-    {
-     "id": "sa-12",
-     "name": "Einbeiniges RDL",
-     "saetze": 2,
-     "wdh": "8 pro Seite",
-     "pause": 40,
-     "gewicht": 10,
-     "notiz": "10-14 kg pro Hand"
-    },
-    {
-     "id": "sa-13",
-     "name": "Back Extension",
-     "saetze": 2,
-     "wdh": "12-15",
-     "pause": 40,
+     "id": "sp-7",
+     "name": "Archer Pull-ups oder explosive Pull-ups",
+     "saetze": 3,
+     "wdh": "3-5",
+     "pause": 90,
      "notiz": "Körpergewicht"
     },
     {
-     "id": "sa-14",
-     "name": "Side Plank",
-     "saetze": 2,
-     "wdh": "30-45 Sek. pro Seite",
-     "pause": 40,
+     "id": "sp-8",
+     "name": "L-Sit oder Hollow Body Hold",
+     "saetze": 3,
+     "wdh": "15-25 Sek.",
+     "pause": 60,
      "notiz": "Körpergewicht"
     },
     {
-     "id": "sa-15",
-     "name": "Hüftabduktion Maschine oder Kabel",
-     "saetze": 2,
-     "wdh": "12-15",
-     "pause": 40,
-     "notiz": "Gewicht einpendeln"
+     "id": "sp-9",
+     "name": "Handstand an der Wand",
+     "saetze": 3,
+     "wdh": "20-30 Sek.",
+     "pause": 60,
+     "notiz": "Körpergewicht"
     },
     {
-     "id": "sa-16",
+     "id": "sp-10",
      "name": "Farmer's Walk",
      "saetze": 3,
      "wdh": "30-40 m",
-     "pause": 60,
+     "pause": 75,
      "gewicht": 26,
-     "notiz": "pro Hand"
+     "notiz": "pro Hand · Spass, nie bis zur Erschöpfung"
     }
    ]
   }
- ],
- "notiz": "Mo Push · Di Pull · Do Legs · Fr Hypertrophie · Sa Power + Stabilisatoren"
+ ]
 }
