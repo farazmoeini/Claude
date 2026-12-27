@@ -2,12 +2,12 @@
  "id": "plan-kompakt",
  "name": "Kompakt",
  "quelle": "claude",
- "version": 2,
- "notiz": "Hypertrophie-Block 4.1.-7.2.2027 (5 Wochen). 4 feste Tage Mo, Di, Do, Sa, optional Spass-Tag Mi oder Fr. Wdh. in Reserve: W1 3, W2 2, W3 1-2, W4 1 (+1 Satz bei Isolation), W5 0-1 (Sätze wie W4). Danach direkt Kraft 2. Progression: obere Wdh.-Zahl in allen Sätzen → +2,5 kg (Kabel/Hanteln +1-2 kg). Bench, Kniebeuge, Deadlift bleiben mit Top-Satz drin, Gewichte nach dem Bench-Test anpassen. Rücken max. 2/10, bei Schmerz Übung beenden, Beinpresse statt Kniebeuge. Pausen: Top-Sätze 3-4 Min., Compounds 2-3 Min., Isolation 60-90 Sek.",
+ "version": 3,
+ "notiz": "Hypertrophie-Block 4.1.-7.2.2027 (5 Wochen). 4 feste Tage Mo, Di, Do, Sa, optional Spass-Tag Mi oder Fr. Wdh. in Reserve: W1 3, W2 2, W3 1-2, W4 1, W5 0-1. Gleiche Sätze, nur härter. Progression: obere Wdh.-Zahl in allen Sätzen → +2,5 kg (Kabel/Hanteln +1-2 kg). Jede Hauptübung hat einen schweren Top-Satz, Bench läuft 2x pro Woche mit der Stange. Rücken max. 2/10, bei Schmerz Übung beenden, Beinpresse statt Kniebeuge. Pausen: Top-Sätze 3-4 Min., Compounds 2-3 Min., Isolation 60-90 Sek. Gewichte nach dem Max-Test: neues Max x Prozent, auf 2,5 kg runden (Bench Mo 83/86/86/88/88 %, Back-off 76 %, Pause-Bench 71 %, Kniebeuge Top 85 %/Back-off 76 %, Deadlift Top 86 %/Back-off 77 %). Startwerte gelten für Max Bench 102, Kniebeuge 132, Deadlift 146.",
  "tage": [
   {
    "id": "mo",
-   "name": "Mo – Oberkörper A, Push",
+   "name": "Mo – Oberkörper A, schwer",
    "uebungen": [
     {
      "id": "mo-1",
@@ -20,50 +20,187 @@
     {
      "id": "mo-2",
      "name": "Flat Bench Langhantel",
-     "saetze": 3,
+     "saetze": 5,
      "wdh": "4",
      "pause": 210,
-     "notiz": "Aufwärmen: 40 kg x 6, 60 kg x 3, 75 kg x 1 · Smith Machine oder Spotter · Gewichte nach dem Bench-Test anpassen",
+     "notiz": "3 x 4 schwer + 2 x 8 Back-off (77,5 kg) · Gewicht je Woche: W1 85, W2 87,5, W3 87,5, W4 90, W5 90 · Aufwärmen: 40 kg x 6, 60 kg x 3, 75 kg x 1 · Smith Machine oder Spotter",
      "ziele": [
       {
        "wdh": "4",
-       "kg": 82.5
+       "kg": 85,
+       "pause": 210
       },
       {
        "wdh": "4",
-       "kg": 85
+       "kg": 85,
+       "pause": 210
       },
       {
        "wdh": "4",
-       "kg": 87.5
+       "kg": 85,
+       "pause": 210
+      },
+      {
+       "wdh": "8",
+       "kg": 77.5
+      },
+      {
+       "wdh": "8",
+       "kg": 77.5
       }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "4",
+        "kg": 85,
+        "pause": 210
+       },
+       {
+        "wdh": "4",
+        "kg": 85,
+        "pause": 210
+       },
+       {
+        "wdh": "4",
+        "kg": 85,
+        "pause": 210
+       },
+       {
+        "wdh": "8",
+        "kg": 77.5
+       },
+       {
+        "wdh": "8",
+        "kg": 77.5
+       }
+      ],
+      [
+       {
+        "wdh": "4",
+        "kg": 87.5,
+        "pause": 210
+       },
+       {
+        "wdh": "4",
+        "kg": 87.5,
+        "pause": 210
+       },
+       {
+        "wdh": "4",
+        "kg": 87.5,
+        "pause": 210
+       },
+       {
+        "wdh": "8",
+        "kg": 77.5
+       },
+       {
+        "wdh": "8",
+        "kg": 77.5
+       }
+      ],
+      [
+       {
+        "wdh": "4",
+        "kg": 87.5,
+        "pause": 210
+       },
+       {
+        "wdh": "4",
+        "kg": 87.5,
+        "pause": 210
+       },
+       {
+        "wdh": "4",
+        "kg": 87.5,
+        "pause": 210
+       },
+       {
+        "wdh": "8",
+        "kg": 77.5
+       },
+       {
+        "wdh": "8",
+        "kg": 77.5
+       }
+      ],
+      [
+       {
+        "wdh": "4",
+        "kg": 90,
+        "pause": 210
+       },
+       {
+        "wdh": "4",
+        "kg": 90,
+        "pause": 210
+       },
+       {
+        "wdh": "4",
+        "kg": 90,
+        "pause": 210
+       },
+       {
+        "wdh": "8",
+        "kg": 77.5
+       },
+       {
+        "wdh": "8",
+        "kg": 77.5
+       }
+      ],
+      [
+       {
+        "wdh": "4",
+        "kg": 90,
+        "pause": 210
+       },
+       {
+        "wdh": "4",
+        "kg": 90,
+        "pause": 210
+       },
+       {
+        "wdh": "4",
+        "kg": 90,
+        "pause": 210
+       },
+       {
+        "wdh": "8",
+        "kg": 77.5
+       },
+       {
+        "wdh": "8",
+        "kg": 77.5
+       }
+      ]
      ]
     },
     {
      "id": "mo-3",
-     "name": "Schrägbank Kurzhanteln (30°)",
+     "name": "T-Row, Brust gestützt",
      "saetze": 3,
+     "wdh": "6-8",
+     "pause": 120,
+     "gewicht": 40
+    },
+    {
+     "id": "mo-4",
+     "name": "Schrägbank Kurzhanteln (30°)",
+     "saetze": 2,
      "wdh": "8-10",
      "pause": 150,
      "gewicht": 26,
      "notiz": "pro Hantel"
     },
     {
-     "id": "mo-4",
+     "id": "mo-5",
      "name": "Cable Fly low-to-high",
      "saetze": 2,
      "wdh": "12-15",
      "pause": 75,
      "gewicht": 15
-    },
-    {
-     "id": "mo-5",
-     "name": "DB Schulterdrücken sitzend",
-     "saetze": 3,
-     "wdh": "8-10",
-     "pause": 120,
-     "gewicht": 18,
-     "notiz": "18-20 kg pro Hantel"
     },
     {
      "id": "mo-6",
@@ -83,11 +220,12 @@
     },
     {
      "id": "mo-8",
-     "name": "Pushdown",
-     "saetze": 2,
+     "name": "Incline DB Curl",
+     "saetze": 3,
      "wdh": "10-12",
      "pause": 75,
-     "notiz": "Gewicht einpendeln"
+     "gewicht": 14,
+     "notiz": "pro Hantel · Schulterdrücken fällt weg, die Schulter trainiert über Bench und Schrägbank mit"
     }
    ]
   },
@@ -101,11 +239,11 @@
      "saetze": 4,
      "wdh": "4-5",
      "pause": 150,
-     "notiz": "Top-Satz + 3 Back-offs · Aufwärmen: 60 kg x 5, 80 kg x 2 · Top-Satz 5 Wdh. geschafft: +2,5 kg",
+     "notiz": "Top-Satz + 3 Back-offs · Aufwärmen: 60 kg x 5, 80 kg x 3, 100 kg x 1 · Top-Satz 5 Wdh. geschafft: +2,5 kg",
      "ziele": [
       {
        "wdh": "4-5",
-       "kg": 110,
+       "kg": 112.5,
        "pause": 210
       },
       {
@@ -125,7 +263,7 @@
     {
      "id": "di-2",
      "name": "Romanian Deadlift",
-     "saetze": 2,
+     "saetze": 3,
      "wdh": "8-10",
      "pause": 120,
      "gewicht": 80
@@ -167,7 +305,7 @@
   },
   {
    "id": "do",
-   "name": "Do – Oberkörper B, Zug",
+   "name": "Do – Oberkörper B, Pump + Zug",
    "uebungen": [
     {
      "id": "do-1",
@@ -194,25 +332,12 @@
     },
     {
      "id": "do-2",
-     "name": "DB Bench 15°",
+     "name": "Flat Bench Pause",
      "saetze": 3,
-     "wdh": "8-10",
+     "wdh": "6-8",
      "pause": 150,
-     "notiz": "pro Hantel",
-     "ziele": [
-      {
-       "wdh": "8-10",
-       "kg": 30
-      },
-      {
-       "wdh": "8-10",
-       "kg": 28
-      },
-      {
-       "wdh": "8-10",
-       "kg": 28
-      }
-     ]
+     "gewicht": 72.5,
+     "notiz": "Stange 1 Sek. auf der Brust"
     },
     {
      "id": "do-3",
@@ -220,7 +345,7 @@
      "saetze": 3,
      "wdh": "10-12",
      "pause": 90,
-     "notiz": "Gewicht einpendeln · Arme fast gestreckt, Zug aus dem Lat, oben Dehnung bewusst halten"
+     "notiz": "Gewicht einpendeln · Arme fast gestreckt, oben Dehnung bewusst halten"
     },
     {
      "id": "do-4",
@@ -232,6 +357,14 @@
     },
     {
      "id": "do-5",
+     "name": "Seitheben Kabel",
+     "saetze": 3,
+     "wdh": "12-15",
+     "pause": 75,
+     "gewicht": 16
+    },
+    {
+     "id": "do-6",
      "name": "Reverse Fly Kabel",
      "saetze": 2,
      "wdh": "12-15",
@@ -239,7 +372,7 @@
      "gewicht": 12
     },
     {
-     "id": "do-6",
+     "id": "do-7",
      "name": "Face Pull",
      "saetze": 2,
      "wdh": "12-15",
@@ -247,21 +380,39 @@
      "gewicht": 45
     },
     {
-     "id": "do-7",
+     "id": "do-8",
      "name": "Preacher Curl",
-     "saetze": 2,
+     "saetze": 3,
      "wdh": "10-12",
      "pause": 15,
      "notiz": "Gewicht einpendeln · Superset mit Pushdown"
     },
     {
-     "id": "do-8",
+     "id": "do-9",
      "name": "Pushdown",
-     "saetze": 2,
+     "saetze": 3,
      "wdh": "10-12",
      "pause": 75,
      "gewicht": 41,
      "notiz": "Superset mit Preacher Curl"
+    },
+    {
+     "id": "do-10",
+     "name": "Biceps Hammer Kabel",
+     "saetze": 2,
+     "wdh": "10-12",
+     "pause": 15,
+     "gewicht": 41,
+     "notiz": "Superset mit Overhead Extension"
+    },
+    {
+     "id": "do-11",
+     "name": "Overhead Extension Kabel",
+     "saetze": 2,
+     "wdh": "10-12",
+     "pause": 75,
+     "gewicht": 41,
+     "notiz": "Superset mit Hammer Kabel"
     }
    ]
   },
@@ -275,20 +426,20 @@
      "saetze": 3,
      "wdh": "3-4",
      "pause": 180,
-     "notiz": "Top-Satz + 2 Back-offs · Aufwärmen: 60 kg x 3, 80 kg x 2, 100 kg x 1 · Top-Satz 4 Wdh. geschafft: +2,5-5 kg",
+     "notiz": "Top-Satz + 2 Back-offs · Aufwärmen: 60 kg x 3, 80 kg x 2, 100 kg x 1, 115 kg x 1 · Top-Satz 4 Wdh. geschafft: +2,5-5 kg",
      "ziele": [
       {
        "wdh": "3-4",
-       "kg": 120,
+       "kg": 125,
        "pause": 210
       },
       {
        "wdh": "5",
-       "kg": 105
+       "kg": 112.5
       },
       {
        "wdh": "5",
-       "kg": 105
+       "kg": 112.5
       }
      ]
     },
@@ -312,16 +463,16 @@
     },
     {
      "id": "sa-4",
-     "name": "Hüftstreckung 45°",
+     "name": "Leg Curl sitzend",
      "saetze": 2,
      "wdh": "10-12",
      "pause": 75,
-     "notiz": "Körpergewicht"
+     "notiz": "Gewicht einpendeln · ersetzt die Hüftstreckung"
     },
     {
      "id": "sa-5",
      "name": "Sitzendes Wadenheben",
-     "saetze": 3,
+     "saetze": 4,
      "wdh": "12-15",
      "pause": 75,
      "gewicht": 50
@@ -329,7 +480,7 @@
     {
      "id": "sa-6",
      "name": "Crunch Maschine",
-     "saetze": 2,
+     "saetze": 3,
      "wdh": "12-15",
      "pause": 60,
      "gewicht": 40
@@ -421,7 +572,7 @@
      "wdh": "30-40 m",
      "pause": 75,
      "gewicht": 26,
-     "notiz": "pro Hand · Spass, nie bis zur Erschöpfung"
+     "notiz": "pro Hand · Spass, nie bis zur Erschöpfung · nicht am Tag vor Bench oder Kniebeuge schwer"
     }
    ]
   }
