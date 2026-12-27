@@ -2,8 +2,8 @@
  "id": "plan-kompakt",
  "name": "Kompakt",
  "quelle": "claude",
- "version": 3,
- "notiz": "Hypertrophie-Block 4.1.-7.2.2027 (5 Wochen). 4 feste Tage Mo, Di, Do, Sa, optional Spass-Tag Mi oder Fr. Wdh. in Reserve: W1 3, W2 2, W3 1-2, W4 1, W5 0-1. Gleiche Sätze, nur härter. Progression: obere Wdh.-Zahl in allen Sätzen → +2,5 kg (Kabel/Hanteln +1-2 kg). Jede Hauptübung hat einen schweren Top-Satz, Bench läuft 2x pro Woche mit der Stange. Rücken max. 2/10, bei Schmerz Übung beenden, Beinpresse statt Kniebeuge. Pausen: Top-Sätze 3-4 Min., Compounds 2-3 Min., Isolation 60-90 Sek. Gewichte nach dem Max-Test: neues Max x Prozent, auf 2,5 kg runden (Bench Mo 83/86/86/88/88 %, Back-off 76 %, Pause-Bench 71 %, Kniebeuge Top 85 %/Back-off 76 %, Deadlift Top 86 %/Back-off 77 %). Startwerte gelten für Max Bench 102, Kniebeuge 132, Deadlift 146.",
+ "version": 4,
+ "notiz": "Hypertrophie-Block 4.1.-7.2.2027 (5 Wochen). 4 feste Tage Mo, Di, Do, Sa, optional Spass-Tag Mi oder Fr. Wdh. in Reserve: W1 3, W2 2, W3 1-2, W4 1, W5 0-1. Gleiche Sätze, nur härter. Progression: obere Wdh.-Zahl in allen Sätzen → +2,5 kg (Kabel/Hanteln +1-2 kg). Jede Hauptübung hat einen schweren Top-Satz, Bench läuft 2x pro Woche mit der Stange. Rücken max. 2/10, bei Schmerz Übung beenden, Beinpresse statt Kniebeuge. Pausen: Top-Sätze 3-4 Min., Compounds 2-3 Min., Isolation 60-90 Sek. Gewichte nach dem Max-Test: neues Max x Prozent, auf 2,5 kg runden (Bench Mo 83/86/86/88/88 %, Back-off 76 %, Pause-Bench 71 %, Kniebeuge Top 85 %/Back-off 76 %, Deadlift Top 86 %/Back-off 77 %). Startwerte gelten für Max Bench 102, Kniebeuge 122, Deadlift 146.",
  "tage": [
   {
    "id": "mo",
@@ -239,24 +239,24 @@
      "saetze": 4,
      "wdh": "4-5",
      "pause": 150,
-     "notiz": "Top-Satz + 3 Back-offs · Aufwärmen: 60 kg x 5, 80 kg x 3, 100 kg x 1 · Top-Satz 5 Wdh. geschafft: +2,5 kg",
+     "notiz": "Top-Satz + 3 Back-offs · Aufwärmen: 60 kg x 5, 80 kg x 3, 95 kg x 1 · Top-Satz 5 Wdh. geschafft: +2,5 kg",
      "ziele": [
       {
        "wdh": "4-5",
-       "kg": 112.5,
+       "kg": 105,
        "pause": 210
       },
       {
        "wdh": "6",
-       "kg": 100
+       "kg": 92.5
       },
       {
        "wdh": "6",
-       "kg": 100
+       "kg": 92.5
       },
       {
        "wdh": "6",
-       "kg": 100
+       "kg": 92.5
       }
      ]
     },
