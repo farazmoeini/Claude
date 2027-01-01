@@ -1,17 +1,17 @@
-# Graph Report - Claude  (2026-11-25)
+# Graph Report - Claude  (2027-01-01)
 
 ## Corpus Check
-- 86 files · ~54,654 words
+- 89 files · ~56,322 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 39 file(s) not represented in the graph (top: (none) 12, .xml 10, .webmanifest 3)
+- Unclassified: 38 file(s) not represented in the graph (top: (none) 13, .xml 10, .webmanifest 3)
 
 ## Summary
-- 830 nodes · 1534 edges · 56 communities (36 shown, 20 thin omitted)
+- 833 nodes · 1536 edges · 55 communities (34 shown, 21 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 19 edges (avg confidence: 0.87)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f50996d6`
+- Built from commit: `4b1c1b85`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -28,7 +28,7 @@
 - app.js
 - AppDelegate
 - caddy
-- streamcut/app.py
+- graphify.sh
 - Tellerblick live schalten: Schritt für Schritt
 - Satzbuch: Trainings-App fürs Handy (Design)
 - ExampleInstrumentedTest.java
@@ -42,7 +42,6 @@
 - steps
 - Top 5 Critical Mistakes
 - Review Focus
-- pdf.js
 - Overload (früher Satzbuch): Trainingstagebuch fürs Handy
 - PrüfFit: Lern-App für Prüfungsvorbereitung
 - StreamCut: Stream-VODs automatisch zu Shorts
@@ -67,31 +66,31 @@
 ## God Nodes (most connected - your core abstractions)
 1. `today()` - 15 edges
 2. `parseZahl()` - 14 edges
-3. `Satzbuch: Trainings-App fürs Handy (Design)` - 14 edges
-4. `parsePlanText()` - 13 edges
+3. `one()` - 13 edges
+4. `run()` - 13 edges
 5. `viewFortschritt()` - 13 edges
-6. `normName()` - 13 edges
-7. `one()` - 13 edges
-8. `run()` - 13 edges
-9. `with` - 12 edges
-10. `env` - 12 edges
+6. `parsePlanText()` - 13 edges
+7. `normName()` - 13 edges
+8. `validierePlan()` - 12 edges
+9. `_load()` - 12 edges
+10. `execute()` - 12 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Task 4: Oberfläche, PWA, PDF- und Claude-Import` --references--> `validierePlan()`  [INFERRED]
   docs/superpowers/plans/2026-11-24-satzbuch.md → satzbuch/js/parser.js
-- `Task 3: Statistik und Timer-Logik` --references--> `normName()`  [INFERRED]
-  docs/superpowers/plans/2026-11-24-satzbuch.md → satzbuch/js/util.js
 - `Task 3: Statistik und Timer-Logik` --references--> `restzeit()`  [INFERRED]
   docs/superpowers/plans/2026-11-24-satzbuch.md → satzbuch/js/stats.js
-- `editorLesen()` --calls--> `parseZahl()`  [EXTRACTED]
-  satzbuch/js/ui.js → satzbuch/js/util.js
+- `Task 3: Statistik und Timer-Logik` --references--> `normName()`  [INFERRED]
+  docs/superpowers/plans/2026-11-24-satzbuch.md → satzbuch/js/util.js
 - `test_targets_floor()` --calls--> `targets()`  [EXTRACTED]
   tellerblick/backend/test_api.py → tellerblick/backend/nutrition.py
+- `editorLesen()` --calls--> `parseZahl()`  [EXTRACTED]
+  satzbuch/js/ui.js → satzbuch/js/util.js
 
 ## Import Cycles
 - None detected.
 
-## Communities (56 total, 20 thin omitted)
+## Communities (55 total, 21 thin omitted)
 
 ### Community 0 - "backend/app.py"
 Cohesion: 0.05
@@ -99,15 +98,15 @@ Nodes (57): add_entries(), add_weight(), analyze(), _day(), day_view(), delete_e
 
 ### Community 1 - "ui.js"
 Cohesion: 0.06
-Nodes (63): Task 3: Statistik und Timer-Logik, zieleText(), alleUebungen(), bestleistungen(), e1rm(), eintragVon(), formatDauer(), kennzahlen() (+55 more)
+Nodes (64): Task 3: Statistik und Timer-Logik, zieleText(), alleUebungen(), bestleistungen(), e1rm(), eintragVon(), formatDauer(), kennzahlen() (+56 more)
 
 ### Community 2 - "parser.js"
-Cohesion: 0.08
-Nodes (39): base64(), MODELL, PLAN_SCHEMA, planMitClaude(), UEBUNG, leseGewichtZelle(), leseSatzZelle(), leseTabellenzeile() (+31 more)
+Cohesion: 0.07
+Nodes (45): base64(), MODELL, PLAN_SCHEMA, planMitClaude(), UEBUNG, leseGewichtZelle(), leseSatzZelle(), leseTabellenzeile() (+37 more)
 
 ### Community 3 - "angebotsblitz/app.py"
-Cohesion: 0.11
-Nodes (35): add_customer(), add_price(), create_quote(), CustomerIn, dashboard(), delete_document(), delete_price(), DocIn (+27 more)
+Cohesion: 0.07
+Nodes (43): add_customer(), add_price(), create_quote(), CustomerIn, dashboard(), delete_document(), delete_price(), DocIn (+35 more)
 
 ### Community 4 - "pipeline.py"
 Cohesion: 0.09
@@ -140,10 +139,6 @@ Nodes (4): Capacitor, AppDelegate, SceneDelegate, UIKit
 ### Community 11 - "caddy"
 Cohesion: 0.08
 Nodes (23): build, env_file, expose, restart, volumes, entrypoint, image, restart (+15 more)
-
-### Community 12 - "streamcut/app.py"
-Cohesion: 0.14
-Nodes (8): create_job(), get_job(), list_jobs(), load_existing(), media(), save(), worker(), report()
 
 ### Community 13 - "Tellerblick live schalten: Schritt für Schritt"
 Cohesion: 0.11
@@ -193,10 +188,6 @@ Nodes (7): 1. [Add Your First Critical Mistake], 2. [Add Second Mistake], 3. [Ad
 Cohesion: 0.25
 Nodes (7): Global Constraints, Review Focus, Satzbuch Implementation Plan, Task 1: Plan-Parser, Task 2: Speicher und Sicherung, Task 4: Oberfläche, PWA, PDF- und Claude-Import, Task 5: Veröffentlichen und Doku
 
-### Community 26 - "pdf.js"
-Cohesion: 0.36
-Nodes (7): lade(), PDFJS_URL, PDFJS_VERSION, PDFJS_WORKER_URL, pdfZuText(), stueckeZuZeilen(), zeileAlsText()
-
 ### Community 27 - "Overload (früher Satzbuch): Trainingstagebuch fürs Handy"
 Cohesion: 0.25
 Nodes (7): Aufbau, Funktionen, Installieren (Android), Lokal starten und testen, Overload (früher Satzbuch): Trainingstagebuch fürs Handy, Plan aus PDF: drei Wege, Planformat (`plans/*.json`)
@@ -238,24 +229,24 @@ Cohesion: 0.50
 Nodes (3): Documentation Index, Session Start (Essential - ~800 tokens), Task-Specific Topics (Load As Needed)
 
 ## Knowledge Gaps
-- **1 isolated node(s):** `PackageDescription`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 327 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **20 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **2 isolated node(s):** `PATH`, `PackageDescription`
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 329 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **21 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `jobs` connect `tellerblick.yml` to `ios`, `android`?**
+- **Why does `jobs` connect `tellerblick.yml` to `android`, `ios`?**
   _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Are the 2 inferred relationships involving `today()` (e.g. with `tab()` and `fail()`) actually correct?**
   _`today()` has 2 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `PackageDescription` to the rest of the system?**
-  _1 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **What connects `PATH`, `PackageDescription` to the rest of the system?**
+  _2 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `backend/app.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.051515151515151514 - nodes in this community are weakly interconnected._
-- **Why does `normName()` connect `parser.js` to `ui.js`?**
+  _Cohesion score 0.050693069306930696 - nodes in this community are weakly interconnected._
+- **Why does `normName()` connect `ui.js` to `parser.js`?**
   _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Should `ui.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.06298904538341157 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06468797564687975 - nodes in this community are weakly interconnected._
 - **Why does `Review Focus` connect `Review Focus` to `ui.js`?**
   _High betweenness centrality (0.002) - this node is a cross-community bridge._
