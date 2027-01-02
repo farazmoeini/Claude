@@ -11,18 +11,6 @@
     "automatisch": true
   },
   {
-    "datei": "kraft.json",
-    "id": "kraftplan-4-tage",
-    "version": 6,
-    "name": "Kraft",
-    "beschreibung": "4 Tage (Mo, Di, Do, Sa) · 4-Wochen-Block für Bench, Kniebeuge, Deadlift · Version 6",
-    "namen": [
-      "Kraftplan 4 Tage",
-      "Kraftplan"
-    ],
-    "automatisch": true
-  },
-  {
     "datei": "kraft2.json",
     "id": "kraftblock-2",
     "version": 1,
@@ -37,5 +25,9 @@
     "datei": "beispiel-ppl.json",
     "name": "Beispiel: Push / Pull / Beine",
     "beschreibung": "3 Tage, klassische Aufteilung. Zum Ausprobieren oder als Vorlage."
+  },
+  {
+    "id": "kraftplan-4-tage",
+    "entfernt": true
   }
 ]
