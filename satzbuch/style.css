@@ -161,6 +161,10 @@ body.im-training.mit-timer { padding-bottom: calc(124px + env(safe-area-inset-bo
 .block { margin: 22px 0 8px; }
 .block-kopf { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
 .block-kopf h2 { font-size: 2rem; }
+.plan-notiz { margin: 0 0 10px; color: var(--text-2); font-size: 0.85rem; }
+.plan-notiz summary { cursor: pointer; color: var(--text-3); padding: 4px 0; width: fit-content; }
+.plan-notiz[open] summary { color: var(--akzent-ink); }
+.plan-notiz ul { margin: 4px 0 0; padding-left: 18px; display: grid; gap: 4px; line-height: 1.4; }
 .wochen { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .chip {
   min-width: 44px; min-height: 36px; padding: 0 10px; border-radius: 999px;

@@ -18,7 +18,7 @@ let fortschrittBlock = "alle";
 let trainingSichtbar = true;
 const imTrainingAnsicht = () => !!store.aktiv && trainingSichtbar;
 // Bei jeder Veröffentlichung erhöhen (gleich wie VERSION in sw.js), damit man auf dem Handy sieht, welche Version läuft.
-const APP_VERSION = 30;
+const APP_VERSION = 31;
 let planUpdates = []; // mitgelieferte Pläne, die neuer sind als die gespeicherte Version
 
 let updatePruefungLaeuft = false;
@@ -369,6 +369,14 @@ function sicherungsHinweis() {
 
 const RE_TAG_KURZ = /^(mo|di|mi|do|fr|sa|so)(?:\s*[–:.-]\s*|\s+)(.*)$/i;
 
+/** Plan-Notiz (Regeln des Blocks), eingeklappt unter dem Plannamen. Ein Satz pro Zeile. */
+function planNotizHTML(plan) {
+  const text = String(plan.notiz || "").trim();
+  if (!text) return "";
+  const saetze = text.split(/(?<=\.)\s+(?=[A-ZÄÖÜ])/);
+  return `<details class="plan-notiz"><summary>Plan-Notiz</summary><ul>${saetze.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details>`;
+}
+
 function blockHTML(plan, tr) {
   const eigene = tr.filter((t) => t.planId === plan.id);
   const letztes = eigene[eigene.length - 1];
@@ -383,6 +391,7 @@ function blockHTML(plan, tr) {
     <header class="block-kopf"><h2>${esc(plan.name)}</h2>
       ${plan.wochen > 1 ? `<div class="wochen" role="group" aria-label="Blockwoche von ${esc(plan.name)}">${Array.from({ length: plan.wochen }, (_, i) => `<button class="chip" data-a="woche" data-plan="${plan.id}" data-w="${i + 1}" aria-pressed="${aktuelleWoche === i + 1}" aria-label="Woche ${i + 1}">W${i + 1}</button>`).join("")}</div>` : ""}
     </header>
+    ${planNotizHTML(plan)}
     <ol class="tage">${plan.tage.map((t, i) => {
       const l = letzterJeTag(t.id);
       const m = t.name.match(RE_TAG_KURZ);
