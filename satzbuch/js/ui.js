@@ -18,7 +18,7 @@ let fortschrittBlock = "alle";
 let trainingSichtbar = true;
 const imTrainingAnsicht = () => !!store.aktiv && trainingSichtbar;
 // Bei jeder Veröffentlichung erhöhen (gleich wie VERSION in sw.js), damit man auf dem Handy sieht, welche Version läuft.
-const APP_VERSION = 29;
+const APP_VERSION = 30;
 let planUpdates = []; // mitgelieferte Pläne, die neuer sind als die gespeicherte Version
 
 let updatePruefungLaeuft = false;
@@ -31,6 +31,17 @@ async function pruefePlanUpdates() {
     const automatisch = [];
     for (const e of liste) {
       if (!e.id) continue;
+      if (e.entfernt) {
+        // Vom Besitzer gelöschter mitgelieferter Plan: einmal entfernen, die Trainings bleiben.
+        const key = "entfernt:" + e.id;
+        if (!store.state.planImporte?.[key] && store.plan(e.id)) {
+          automatisch.push(`„${store.plan(e.id).name}“ wurde entfernt`);
+          store.loeschePlan(e.id);
+        }
+        store.state.planImporte = { ...store.state.planImporte, [key]: 1 };
+        store.save();
+        continue;
+      }
       // Gespeicherten Plan über die ID finden, sonst über den Namen (z. B. per PDF oder Datei angelegt).
       const namen = [e.name, ...(e.namen || [])].map(normName);
       const treffer = store.state.plaene.filter((x) => x.id === e.id || namen.includes(normName(x.name)));
@@ -402,8 +413,8 @@ function viewHeute() {
   const tr = store.state.trainings;
   const plaene = [...store.state.plaene].sort((a, b) => (b.id === store.state.aktiverPlanId) - (a.id === store.state.aktiverPlanId));
   if (!plaene.length) {
-    return `<div class="karte willkommen"><h2>Leg deinen Plan an</h2><p class="dezent">Übernimm „Kompakt“ und „Kraft“ mit einem Tipp, hol einen Plan aus einer Datei (PDF, Word, Excel) oder bau dir selbst einen.</p>
-      <div class="btn-reihe"><button class="btn primaer voll" data-a="eigene-plaene">Kompakt + Kraft übernehmen</button></div>
+    return `<div class="karte willkommen"><h2>Leg deinen Plan an</h2><p class="dezent">Übernimm „Kompakt“ und „Kraft 2“ mit einem Tipp, hol einen Plan aus einer Datei (PDF, Word, Excel) oder bau dir selbst einen.</p>
+      <div class="btn-reihe"><button class="btn primaer voll" data-a="eigene-plaene">Kompakt + Kraft 2 übernehmen</button></div>
       <div class="btn-reihe"><button class="btn" data-a="import-datei">Plan aus Datei</button><button class="btn" data-a="plan-neu">Selbst anlegen</button></div></div>`;
   }
   return `
@@ -593,7 +604,7 @@ function viewPlaene() {
     <h2 class="abschnitt-titel">Plan hinzufügen</h2>
     <ul class="aktions-liste">
       <li><button data-a="import-datei"><strong>Plan importieren</strong><span>PDF, Word, Excel, CSV, Text${hatKey ? " oder Foto" : ""}. Du siehst vorher, was erkannt wurde.</span></button></li>
-      <li><button data-a="mitgeliefert"><strong>Mitgelieferte Pläne</strong><span>Kompakt, Kraft und ein Beispiel</span></button></li>
+      <li><button data-a="mitgeliefert"><strong>Mitgelieferte Pläne</strong><span>Kompakt, Kraft 2 und ein Beispiel</span></button></li>
       <li><button data-a="plan-neu"><strong>Selbst anlegen</strong><span>Leerer Plan im Editor</span></button></li>
     </ul>
     <p class="klein teilen-tipp">Tipp: In WhatsApp, Gmail oder der Dateien-App „Teilen“ antippen und Overload wählen. Der Plan landet direkt hier.</p>`;
@@ -791,12 +802,12 @@ const aktionen = {
   woche: (d) => { store.setzePlanWoche(d.plan, +d.w); render(); },
   "eigene-plaene": async () => {
     try {
-      for (const datei of ["kompakt.json", "kraft.json"]) {
+      for (const datei of ["kompakt.json", "kraft2.json"]) {
         const plan = validierePlan(await (await fetch("plans/" + datei, { cache: "no-cache" })).json());
         store.setPlan(plan, { aktivSetzen: false });
       }
       render();
-      toast("„Kompakt“ und „Kraft“ übernommen.");
+      toast("„Kompakt“ und „Kraft 2“ übernommen.");
     } catch (err) {
       toast("Pläne konnten nicht geladen werden: " + err.message);
     }
@@ -854,7 +865,7 @@ const aktionen = {
   mitgeliefert: async () => {
     try {
       const liste = await (await fetch("plans/index.json", { cache: "no-cache" })).json();
-      oeffneDialog("Mitgelieferte Pläne", liste.map((p) => `<button class="liste-eintrag" data-a="mitgeliefert-laden" data-datei="${esc(p.datei)}"><strong>${esc(p.name)}</strong><div class="dezent">${esc(p.beschreibung || "")}</div></button>`).join("") || `<p class="dezent">Noch keine.</p>`);
+      oeffneDialog("Mitgelieferte Pläne", liste.filter((p) => p.datei).map((p) => `<button class="liste-eintrag" data-a="mitgeliefert-laden" data-datei="${esc(p.datei)}"><strong>${esc(p.name)}</strong><div class="dezent">${esc(p.beschreibung || "")}</div></button>`).join("") || `<p class="dezent">Noch keine.</p>`);
     } catch {
       toast("Liste konnte nicht geladen werden.");
     }
