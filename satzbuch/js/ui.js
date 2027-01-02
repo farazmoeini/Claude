@@ -18,7 +18,7 @@ let fortschrittBlock = "alle";
 let trainingSichtbar = true;
 const imTrainingAnsicht = () => !!store.aktiv && trainingSichtbar;
 // Bei jeder Veröffentlichung erhöhen (gleich wie VERSION in sw.js), damit man auf dem Handy sieht, welche Version läuft.
-const APP_VERSION = 27;
+const APP_VERSION = 28;
 let planUpdates = []; // mitgelieferte Pläne, die neuer sind als die gespeicherte Version
 
 let updatePruefungLaeuft = false;
@@ -416,10 +416,16 @@ function viewHeute() {
     ${plaene.map((p) => blockHTML(p, tr)).join("")}`;
 }
 
+/** Notiz der laufenden Blockwoche (z. B. Wdh. in Reserve) im Trainingskopf. */
+function wochenNotizHTML(a) {
+  const n = a.woche ? store.plan(a.planId)?.wochenNotiz?.[a.woche - 1] : "";
+  return n ? `<span class="tr-wochen-notiz">${esc(n)}</span>` : "";
+}
+
 function viewTraining() {
   const a = store.aktiv;
   return `
-    <div class="tr-kopf"><div class="tr-status"><span class="tr-uhr" id="dauer">0:00</span><span class="dezent">${a.woche ? `Woche ${a.woche}, ` : ""}${saetzeText(a)}</span></div>
+    <div class="tr-kopf"><div class="tr-status"><span class="tr-uhr" id="dauer">0:00</span><span class="dezent">${a.woche ? `Woche ${a.woche}, ` : ""}${saetzeText(a)}</span>${wochenNotizHTML(a)}</div>
       <div class="zeile"><button class="btn klein-btn" data-a="abbrechen">Verwerfen</button><button class="btn primaer klein-btn" data-a="beenden">Beenden</button></div></div>
     ${a.eintraege.map((e, ei) => {
       const letzteBlock = store.letzteSaetze(e.uebungName, a.planId);

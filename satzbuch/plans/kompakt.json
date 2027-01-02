@@ -2,12 +2,19 @@
  "id": "plan-kompakt",
  "name": "Kompakt",
  "quelle": "claude",
- "version": 4,
- "notiz": "Hypertrophie-Block 4.1.-7.2.2027 (5 Wochen). 4 feste Tage Mo, Di, Do, Sa, optional Spass-Tag Mi oder Fr. Wdh. in Reserve: W1 3, W2 2, W3 1-2, W4 1, W5 0-1. Gleiche Sätze, nur härter. Progression: obere Wdh.-Zahl in allen Sätzen → +2,5 kg (Kabel/Hanteln +1-2 kg). Jede Hauptübung hat einen schweren Top-Satz, Bench läuft 2x pro Woche mit der Stange. Rücken max. 2/10, bei Schmerz Übung beenden, Beinpresse statt Kniebeuge. Pausen: Top-Sätze 3-4 Min., Compounds 2-3 Min., Isolation 60-90 Sek. Gewichte nach dem Max-Test: neues Max x Prozent, auf 2,5 kg runden (Bench Mo 83/86/86/88/88 %, Back-off 76 %, Pause-Bench 71 %, Kniebeuge Top 85 %/Back-off 76 %, Deadlift Top 86 %/Back-off 77 %). Startwerte gelten für Max Bench 102, Kniebeuge 122, Deadlift 146.",
+ "version": 5,
+ "notiz": "Hypertrophie-Block 4.1.-7.2.2027 (5 Wochen). Mo, Di, Do, Sa fest, Mi optional Spass-Tag, Fr und So frei (ab März So Lauf). Wdh. in Reserve: W1 3, W2 2, W3 1-2, W4 1, W5 0-1. Plan-Gewichte: obere Wdh.-Zahl in allen Sätzen geschafft → nächste Woche das Plan-Gewicht, sonst gleich bleiben. Mit mehr Reserve als geplant geschafft: +2,5 kg (Kabel/Hanteln +1-2 kg). Einpendeln: in W1 ein Gewicht suchen, in der App notieren, in W3 und W5 eine Stufe mehr. Rücken max. 2/10, bei Schmerz Übung beenden, Beinpresse statt Kniebeuge. Pausen: Top-Sätze 3-4 Min., Compounds 2-3 Min., Isolation 60-90 Sek. Basis: Bench 102,5, Kniebeuge 130, Deadlift 155.",
+ "wochenNotiz": [
+  "3 Wdh. in Reserve",
+  "2 Wdh. in Reserve",
+  "1-2 Wdh. in Reserve",
+  "1 Wdh. in Reserve",
+  "0-1 Wdh. in Reserve"
+ ],
  "tage": [
   {
    "id": "mo",
-   "name": "Mo – Oberkörper A, schwer",
+   "name": "Mo – Oberkörper A (Bench schwer)",
    "uebungen": [
     {
      "id": "mo-1",
@@ -15,7 +22,69 @@
      "saetze": 2,
      "wdh": "12-15 pro Seite",
      "pause": 60,
-     "notiz": "Aufwärmen · leicht, 2-4 kg"
+     "notiz": "Aufwärmen · kg pro Seite",
+     "ziele": [
+      {
+       "wdh": "12-15 pro Seite",
+       "kg": 4
+      },
+      {
+       "wdh": "12-15 pro Seite",
+       "kg": 4
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "12-15 pro Seite",
+        "kg": 4
+       },
+       {
+        "wdh": "12-15 pro Seite",
+        "kg": 4
+       }
+      ],
+      [
+       {
+        "wdh": "12-15 pro Seite",
+        "kg": 4
+       },
+       {
+        "wdh": "12-15 pro Seite",
+        "kg": 4
+       }
+      ],
+      [
+       {
+        "wdh": "12-15 pro Seite",
+        "kg": 5
+       },
+       {
+        "wdh": "12-15 pro Seite",
+        "kg": 5
+       }
+      ],
+      [
+       {
+        "wdh": "12-15 pro Seite",
+        "kg": 5
+       },
+       {
+        "wdh": "12-15 pro Seite",
+        "kg": 5
+       }
+      ],
+      [
+       {
+        "wdh": "12-15 pro Seite",
+        "kg": 5
+       },
+       {
+        "wdh": "12-15 pro Seite",
+        "kg": 5
+       }
+      ]
+     ]
     },
     {
      "id": "mo-2",
@@ -23,7 +92,7 @@
      "saetze": 5,
      "wdh": "4",
      "pause": 210,
-     "notiz": "3 x 4 schwer + 2 x 8 Back-off (77,5 kg) · Gewicht je Woche: W1 85, W2 87,5, W3 87,5, W4 90, W5 90 · Aufwärmen: 40 kg x 6, 60 kg x 3, 75 kg x 1 · Smith Machine oder Spotter",
+     "notiz": "3 x 4 schwer (alle 3 Sätze gleiches Gewicht) + 2 x 8 Back-off · Aufwärmen: 40 kg x 6, 60 kg x 3, 75 kg x 1 · Smith Machine oder Spotter",
      "ziele": [
       {
        "wdh": "4",
@@ -42,11 +111,13 @@
       },
       {
        "wdh": "8",
-       "kg": 77.5
+       "kg": 77.5,
+       "pause": 150
       },
       {
        "wdh": "8",
-       "kg": 77.5
+       "kg": 77.5,
+       "pause": 150
       }
      ],
      "wochen": [
@@ -68,11 +139,13 @@
        },
        {
         "wdh": "8",
-        "kg": 77.5
+        "kg": 77.5,
+        "pause": 150
        },
        {
         "wdh": "8",
-        "kg": 77.5
+        "kg": 77.5,
+        "pause": 150
        }
       ],
       [
@@ -93,11 +166,13 @@
        },
        {
         "wdh": "8",
-        "kg": 77.5
+        "kg": 77.5,
+        "pause": 150
        },
        {
         "wdh": "8",
-        "kg": 77.5
+        "kg": 77.5,
+        "pause": 150
        }
       ],
       [
@@ -118,11 +193,13 @@
        },
        {
         "wdh": "8",
-        "kg": 77.5
+        "kg": 80,
+        "pause": 150
        },
        {
         "wdh": "8",
-        "kg": 77.5
+        "kg": 80,
+        "pause": 150
        }
       ],
       [
@@ -143,11 +220,13 @@
        },
        {
         "wdh": "8",
-        "kg": 77.5
+        "kg": 80,
+        "pause": 150
        },
        {
         "wdh": "8",
-        "kg": 77.5
+        "kg": 80,
+        "pause": 150
        }
       ],
       [
@@ -168,11 +247,13 @@
        },
        {
         "wdh": "8",
-        "kg": 77.5
+        "kg": 80,
+        "pause": 150
        },
        {
         "wdh": "8",
-        "kg": 77.5
+        "kg": 80,
+        "pause": 150
        }
       ]
      ]
@@ -182,8 +263,93 @@
      "name": "T-Row, Brust gestützt",
      "saetze": 3,
      "wdh": "6-8",
-     "pause": 120,
-     "gewicht": 40
+     "pause": 150,
+     "ziele": [
+      {
+       "wdh": "6-8",
+       "kg": 40
+      },
+      {
+       "wdh": "6-8",
+       "kg": 40
+      },
+      {
+       "wdh": "6-8",
+       "kg": 40
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "6-8",
+        "kg": 40
+       },
+       {
+        "wdh": "6-8",
+        "kg": 40
+       },
+       {
+        "wdh": "6-8",
+        "kg": 40
+       }
+      ],
+      [
+       {
+        "wdh": "6-8",
+        "kg": 42.5
+       },
+       {
+        "wdh": "6-8",
+        "kg": 42.5
+       },
+       {
+        "wdh": "6-8",
+        "kg": 42.5
+       }
+      ],
+      [
+       {
+        "wdh": "6-8",
+        "kg": 42.5
+       },
+       {
+        "wdh": "6-8",
+        "kg": 42.5
+       },
+       {
+        "wdh": "6-8",
+        "kg": 42.5
+       }
+      ],
+      [
+       {
+        "wdh": "6-8",
+        "kg": 45
+       },
+       {
+        "wdh": "6-8",
+        "kg": 45
+       },
+       {
+        "wdh": "6-8",
+        "kg": 45
+       }
+      ],
+      [
+       {
+        "wdh": "6-8",
+        "kg": 45
+       },
+       {
+        "wdh": "6-8",
+        "kg": 45
+       },
+       {
+        "wdh": "6-8",
+        "kg": 45
+       }
+      ]
+     ]
     },
     {
      "id": "mo-4",
@@ -191,8 +357,69 @@
      "saetze": 2,
      "wdh": "8-10",
      "pause": 150,
-     "gewicht": 26,
-     "notiz": "pro Hantel"
+     "notiz": "pro Hand",
+     "ziele": [
+      {
+       "wdh": "8-10",
+       "kg": 26
+      },
+      {
+       "wdh": "8-10",
+       "kg": 26
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "8-10",
+        "kg": 26
+       },
+       {
+        "wdh": "8-10",
+        "kg": 26
+       }
+      ],
+      [
+       {
+        "wdh": "8-10",
+        "kg": 26
+       },
+       {
+        "wdh": "8-10",
+        "kg": 26
+       }
+      ],
+      [
+       {
+        "wdh": "8-10",
+        "kg": 28
+       },
+       {
+        "wdh": "8-10",
+        "kg": 28
+       }
+      ],
+      [
+       {
+        "wdh": "8-10",
+        "kg": 28
+       },
+       {
+        "wdh": "8-10",
+        "kg": 28
+       }
+      ],
+      [
+       {
+        "wdh": "8-10",
+        "kg": 28
+       },
+       {
+        "wdh": "8-10",
+        "kg": 28
+       }
+      ]
+     ]
     },
     {
      "id": "mo-5",
@@ -200,7 +427,68 @@
      "saetze": 2,
      "wdh": "12-15",
      "pause": 75,
-     "gewicht": 15
+     "ziele": [
+      {
+       "wdh": "12-15",
+       "kg": 15
+      },
+      {
+       "wdh": "12-15",
+       "kg": 15
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "12-15",
+        "kg": 15
+       },
+       {
+        "wdh": "12-15",
+        "kg": 15
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 15
+       },
+       {
+        "wdh": "12-15",
+        "kg": 15
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 17.5
+       },
+       {
+        "wdh": "12-15",
+        "kg": 17.5
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 17.5
+       },
+       {
+        "wdh": "12-15",
+        "kg": 17.5
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 20
+       },
+       {
+        "wdh": "12-15",
+        "kg": 20
+       }
+      ]
+     ]
     },
     {
      "id": "mo-6",
@@ -208,7 +496,92 @@
      "saetze": 3,
      "wdh": "12-15",
      "pause": 75,
-     "gewicht": 18
+     "ziele": [
+      {
+       "wdh": "12-15",
+       "kg": 18
+      },
+      {
+       "wdh": "12-15",
+       "kg": 18
+      },
+      {
+       "wdh": "12-15",
+       "kg": 18
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "12-15",
+        "kg": 18
+       },
+       {
+        "wdh": "12-15",
+        "kg": 18
+       },
+       {
+        "wdh": "12-15",
+        "kg": 18
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 18
+       },
+       {
+        "wdh": "12-15",
+        "kg": 18
+       },
+       {
+        "wdh": "12-15",
+        "kg": 18
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 19
+       },
+       {
+        "wdh": "12-15",
+        "kg": 19
+       },
+       {
+        "wdh": "12-15",
+        "kg": 19
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 20
+       },
+       {
+        "wdh": "12-15",
+        "kg": 20
+       },
+       {
+        "wdh": "12-15",
+        "kg": 20
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 20
+       },
+       {
+        "wdh": "12-15",
+        "kg": 20
+       },
+       {
+        "wdh": "12-15",
+        "kg": 20
+       }
+      ]
+     ]
     },
     {
      "id": "mo-7",
@@ -216,7 +589,68 @@
      "saetze": 2,
      "wdh": "10-12",
      "pause": 75,
-     "gewicht": 41
+     "ziele": [
+      {
+       "wdh": "10-12",
+       "kg": 41
+      },
+      {
+       "wdh": "10-12",
+       "kg": 41
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "10-12",
+        "kg": 41
+       },
+       {
+        "wdh": "10-12",
+        "kg": 41
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 41
+       },
+       {
+        "wdh": "10-12",
+        "kg": 41
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 43
+       },
+       {
+        "wdh": "10-12",
+        "kg": 43
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 43
+       },
+       {
+        "wdh": "10-12",
+        "kg": 43
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 45
+       },
+       {
+        "wdh": "10-12",
+        "kg": 45
+       }
+      ]
+     ]
     },
     {
      "id": "mo-8",
@@ -224,8 +658,93 @@
      "saetze": 3,
      "wdh": "10-12",
      "pause": 75,
-     "gewicht": 14,
-     "notiz": "pro Hantel · Schulterdrücken fällt weg, die Schulter trainiert über Bench und Schrägbank mit"
+     "notiz": "pro Hand",
+     "ziele": [
+      {
+       "wdh": "10-12",
+       "kg": 14
+      },
+      {
+       "wdh": "10-12",
+       "kg": 14
+      },
+      {
+       "wdh": "10-12",
+       "kg": 14
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "10-12",
+        "kg": 14
+       },
+       {
+        "wdh": "10-12",
+        "kg": 14
+       },
+       {
+        "wdh": "10-12",
+        "kg": 14
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 14
+       },
+       {
+        "wdh": "10-12",
+        "kg": 14
+       },
+       {
+        "wdh": "10-12",
+        "kg": 14
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 14
+       },
+       {
+        "wdh": "10-12",
+        "kg": 14
+       },
+       {
+        "wdh": "10-12",
+        "kg": 14
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 16
+       },
+       {
+        "wdh": "10-12",
+        "kg": 16
+       },
+       {
+        "wdh": "10-12",
+        "kg": 16
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 16
+       },
+       {
+        "wdh": "10-12",
+        "kg": 16
+       },
+       {
+        "wdh": "10-12",
+        "kg": 16
+       }
+      ]
+     ]
     }
    ]
   },
@@ -239,25 +758,140 @@
      "saetze": 4,
      "wdh": "4-5",
      "pause": 150,
-     "notiz": "Top-Satz + 3 Back-offs · Aufwärmen: 60 kg x 5, 80 kg x 3, 95 kg x 1 · Top-Satz 5 Wdh. geschafft: +2,5 kg",
+     "notiz": "Top-Satz 1 x 4-5 + 3 x 6 Back-offs · Aufwärmen: 60 kg x 5, 80 kg x 3, 95 kg x 1 · unten kurz ruhig, Brust hoch, Rumpf fest",
      "ziele": [
       {
        "wdh": "4-5",
-       "kg": 105,
+       "kg": 110,
        "pause": 210
       },
       {
        "wdh": "6",
-       "kg": 92.5
+       "kg": 100,
+       "pause": 150
       },
       {
        "wdh": "6",
-       "kg": 92.5
+       "kg": 100,
+       "pause": 150
       },
       {
        "wdh": "6",
-       "kg": 92.5
+       "kg": 100,
+       "pause": 150
       }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "4-5",
+        "kg": 110,
+        "pause": 210
+       },
+       {
+        "wdh": "6",
+        "kg": 100,
+        "pause": 150
+       },
+       {
+        "wdh": "6",
+        "kg": 100,
+        "pause": 150
+       },
+       {
+        "wdh": "6",
+        "kg": 100,
+        "pause": 150
+       }
+      ],
+      [
+       {
+        "wdh": "4-5",
+        "kg": 110,
+        "pause": 210
+       },
+       {
+        "wdh": "6",
+        "kg": 100,
+        "pause": 150
+       },
+       {
+        "wdh": "6",
+        "kg": 100,
+        "pause": 150
+       },
+       {
+        "wdh": "6",
+        "kg": 100,
+        "pause": 150
+       }
+      ],
+      [
+       {
+        "wdh": "4-5",
+        "kg": 112.5,
+        "pause": 210
+       },
+       {
+        "wdh": "6",
+        "kg": 102.5,
+        "pause": 150
+       },
+       {
+        "wdh": "6",
+        "kg": 102.5,
+        "pause": 150
+       },
+       {
+        "wdh": "6",
+        "kg": 102.5,
+        "pause": 150
+       }
+      ],
+      [
+       {
+        "wdh": "4-5",
+        "kg": 112.5,
+        "pause": 210
+       },
+       {
+        "wdh": "6",
+        "kg": 102.5,
+        "pause": 150
+       },
+       {
+        "wdh": "6",
+        "kg": 102.5,
+        "pause": 150
+       },
+       {
+        "wdh": "6",
+        "kg": 102.5,
+        "pause": 150
+       }
+      ],
+      [
+       {
+        "wdh": "4-5",
+        "kg": 115,
+        "pause": 210
+       },
+       {
+        "wdh": "6",
+        "kg": 102.5,
+        "pause": 150
+       },
+       {
+        "wdh": "6",
+        "kg": 102.5,
+        "pause": 150
+       },
+       {
+        "wdh": "6",
+        "kg": 102.5,
+        "pause": 150
+       }
+      ]
      ]
     },
     {
@@ -265,8 +899,93 @@
      "name": "Romanian Deadlift",
      "saetze": 3,
      "wdh": "8-10",
-     "pause": 120,
-     "gewicht": 80
+     "pause": 150,
+     "ziele": [
+      {
+       "wdh": "8-10",
+       "kg": 80
+      },
+      {
+       "wdh": "8-10",
+       "kg": 80
+      },
+      {
+       "wdh": "8-10",
+       "kg": 80
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "8-10",
+        "kg": 80
+       },
+       {
+        "wdh": "8-10",
+        "kg": 80
+       },
+       {
+        "wdh": "8-10",
+        "kg": 80
+       }
+      ],
+      [
+       {
+        "wdh": "8-10",
+        "kg": 82.5
+       },
+       {
+        "wdh": "8-10",
+        "kg": 82.5
+       },
+       {
+        "wdh": "8-10",
+        "kg": 82.5
+       }
+      ],
+      [
+       {
+        "wdh": "8-10",
+        "kg": 82.5
+       },
+       {
+        "wdh": "8-10",
+        "kg": 82.5
+       },
+       {
+        "wdh": "8-10",
+        "kg": 82.5
+       }
+      ],
+      [
+       {
+        "wdh": "8-10",
+        "kg": 85
+       },
+       {
+        "wdh": "8-10",
+        "kg": 85
+       },
+       {
+        "wdh": "8-10",
+        "kg": 85
+       }
+      ],
+      [
+       {
+        "wdh": "8-10",
+        "kg": 85
+       },
+       {
+        "wdh": "8-10",
+        "kg": 85
+       },
+       {
+        "wdh": "8-10",
+        "kg": 85
+       }
+      ]
+     ]
     },
     {
      "id": "di-3",
@@ -274,7 +993,92 @@
      "saetze": 3,
      "wdh": "10-12",
      "pause": 75,
-     "gewicht": 64
+     "ziele": [
+      {
+       "wdh": "10-12",
+       "kg": 64
+      },
+      {
+       "wdh": "10-12",
+       "kg": 64
+      },
+      {
+       "wdh": "10-12",
+       "kg": 64
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "10-12",
+        "kg": 64
+       },
+       {
+        "wdh": "10-12",
+        "kg": 64
+       },
+       {
+        "wdh": "10-12",
+        "kg": 64
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 64
+       },
+       {
+        "wdh": "10-12",
+        "kg": 64
+       },
+       {
+        "wdh": "10-12",
+        "kg": 64
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 66
+       },
+       {
+        "wdh": "10-12",
+        "kg": 66
+       },
+       {
+        "wdh": "10-12",
+        "kg": 66
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 66
+       },
+       {
+        "wdh": "10-12",
+        "kg": 66
+       },
+       {
+        "wdh": "10-12",
+        "kg": 66
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 68
+       },
+       {
+        "wdh": "10-12",
+        "kg": 68
+       },
+       {
+        "wdh": "10-12",
+        "kg": 68
+       }
+      ]
+     ]
     },
     {
      "id": "di-4",
@@ -282,7 +1086,7 @@
      "saetze": 3,
      "wdh": "10-12",
      "pause": 75,
-     "notiz": "Gewicht einpendeln"
+     "notiz": "in W1 einpendeln · W2 gleich, W3 eine Stufe mehr, W4 gleich, W5 eine Stufe mehr"
     },
     {
      "id": "di-5",
@@ -290,8 +1094,93 @@
      "saetze": 3,
      "wdh": "8-12",
      "pause": 75,
-     "gewicht": 70,
-     "notiz": "unten 2 Sek. Pause"
+     "notiz": "unten 2 Sek. Pause",
+     "ziele": [
+      {
+       "wdh": "8-12",
+       "kg": 70
+      },
+      {
+       "wdh": "8-12",
+       "kg": 70
+      },
+      {
+       "wdh": "8-12",
+       "kg": 70
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "8-12",
+        "kg": 70
+       },
+       {
+        "wdh": "8-12",
+        "kg": 70
+       },
+       {
+        "wdh": "8-12",
+        "kg": 70
+       }
+      ],
+      [
+       {
+        "wdh": "8-12",
+        "kg": 72.5
+       },
+       {
+        "wdh": "8-12",
+        "kg": 72.5
+       },
+       {
+        "wdh": "8-12",
+        "kg": 72.5
+       }
+      ],
+      [
+       {
+        "wdh": "8-12",
+        "kg": 72.5
+       },
+       {
+        "wdh": "8-12",
+        "kg": 72.5
+       },
+       {
+        "wdh": "8-12",
+        "kg": 72.5
+       }
+      ],
+      [
+       {
+        "wdh": "8-12",
+        "kg": 75
+       },
+       {
+        "wdh": "8-12",
+        "kg": 75
+       },
+       {
+        "wdh": "8-12",
+        "kg": 75
+       }
+      ],
+      [
+       {
+        "wdh": "8-12",
+        "kg": 75
+       },
+       {
+        "wdh": "8-12",
+        "kg": 75
+       },
+       {
+        "wdh": "8-12",
+        "kg": 75
+       }
+      ]
+     ]
     },
     {
      "id": "di-6",
@@ -305,29 +1194,118 @@
   },
   {
    "id": "do",
-   "name": "Do – Oberkörper B, Pump + Zug",
+   "name": "Do – Oberkörper B, Pump und Zug",
    "uebungen": [
     {
      "id": "do-1",
      "name": "Pull-ups",
      "saetze": 3,
      "wdh": "4-5",
-     "pause": 120,
-     "notiz": "Zusatzgewicht · Top-Satz zuerst",
+     "pause": 150,
+     "notiz": "Zusatzgewicht am Gürtel · Top-Satz zuerst",
      "ziele": [
       {
        "wdh": "4-5",
        "kg": 12.5,
-       "pause": 150
+       "pause": 210
       },
       {
        "wdh": "5-6",
-       "kg": 10
+       "kg": 10,
+       "pause": 150
       },
       {
        "wdh": "6-7",
-       "kg": 7.5
+       "kg": 7.5,
+       "pause": 150
       }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "4-5",
+        "kg": 12.5,
+        "pause": 210
+       },
+       {
+        "wdh": "5-6",
+        "kg": 10,
+        "pause": 150
+       },
+       {
+        "wdh": "6-7",
+        "kg": 7.5,
+        "pause": 150
+       }
+      ],
+      [
+       {
+        "wdh": "4-5",
+        "kg": 12.5,
+        "pause": 210
+       },
+       {
+        "wdh": "5-6",
+        "kg": 10,
+        "pause": 150
+       },
+       {
+        "wdh": "6-7",
+        "kg": 7.5,
+        "pause": 150
+       }
+      ],
+      [
+       {
+        "wdh": "4-5",
+        "kg": 15,
+        "pause": 210
+       },
+       {
+        "wdh": "5-6",
+        "kg": 12.5,
+        "pause": 150
+       },
+       {
+        "wdh": "6-7",
+        "kg": 10,
+        "pause": 150
+       }
+      ],
+      [
+       {
+        "wdh": "4-5",
+        "kg": 15,
+        "pause": 210
+       },
+       {
+        "wdh": "5-6",
+        "kg": 12.5,
+        "pause": 150
+       },
+       {
+        "wdh": "6-7",
+        "kg": 10,
+        "pause": 150
+       }
+      ],
+      [
+       {
+        "wdh": "4-5",
+        "kg": 15,
+        "pause": 210
+       },
+       {
+        "wdh": "5-6",
+        "kg": 12.5,
+        "pause": 150
+       },
+       {
+        "wdh": "6-7",
+        "kg": 10,
+        "pause": 150
+       }
+      ]
      ]
     },
     {
@@ -336,8 +1314,93 @@
      "saetze": 3,
      "wdh": "6-8",
      "pause": 150,
-     "gewicht": 72.5,
-     "notiz": "Stange 1 Sek. auf der Brust"
+     "notiz": "Stange 1 Sek. auf der Brust",
+     "ziele": [
+      {
+       "wdh": "6-8",
+       "kg": 72.5
+      },
+      {
+       "wdh": "6-8",
+       "kg": 72.5
+      },
+      {
+       "wdh": "6-8",
+       "kg": 72.5
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "6-8",
+        "kg": 72.5
+       },
+       {
+        "wdh": "6-8",
+        "kg": 72.5
+       },
+       {
+        "wdh": "6-8",
+        "kg": 72.5
+       }
+      ],
+      [
+       {
+        "wdh": "6-8",
+        "kg": 72.5
+       },
+       {
+        "wdh": "6-8",
+        "kg": 72.5
+       },
+       {
+        "wdh": "6-8",
+        "kg": 72.5
+       }
+      ],
+      [
+       {
+        "wdh": "6-8",
+        "kg": 75
+       },
+       {
+        "wdh": "6-8",
+        "kg": 75
+       },
+       {
+        "wdh": "6-8",
+        "kg": 75
+       }
+      ],
+      [
+       {
+        "wdh": "6-8",
+        "kg": 75
+       },
+       {
+        "wdh": "6-8",
+        "kg": 75
+       },
+       {
+        "wdh": "6-8",
+        "kg": 75
+       }
+      ],
+      [
+       {
+        "wdh": "6-8",
+        "kg": 77.5
+       },
+       {
+        "wdh": "6-8",
+        "kg": 77.5
+       },
+       {
+        "wdh": "6-8",
+        "kg": 77.5
+       }
+      ]
+     ]
     },
     {
      "id": "do-3",
@@ -345,7 +1408,7 @@
      "saetze": 3,
      "wdh": "10-12",
      "pause": 90,
-     "notiz": "Gewicht einpendeln · Arme fast gestreckt, oben Dehnung bewusst halten"
+     "notiz": "in W1 einpendeln · W2 gleich, W3 eine Stufe mehr, W4 gleich, W5 eine Stufe mehr · oben Dehnung bewusst halten"
     },
     {
      "id": "do-4",
@@ -353,7 +1416,92 @@
      "saetze": 3,
      "wdh": "8-12",
      "pause": 90,
-     "gewicht": 59
+     "ziele": [
+      {
+       "wdh": "8-12",
+       "kg": 59
+      },
+      {
+       "wdh": "8-12",
+       "kg": 59
+      },
+      {
+       "wdh": "8-12",
+       "kg": 59
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "8-12",
+        "kg": 59
+       },
+       {
+        "wdh": "8-12",
+        "kg": 59
+       },
+       {
+        "wdh": "8-12",
+        "kg": 59
+       }
+      ],
+      [
+       {
+        "wdh": "8-12",
+        "kg": 59
+       },
+       {
+        "wdh": "8-12",
+        "kg": 59
+       },
+       {
+        "wdh": "8-12",
+        "kg": 59
+       }
+      ],
+      [
+       {
+        "wdh": "8-12",
+        "kg": 61
+       },
+       {
+        "wdh": "8-12",
+        "kg": 61
+       },
+       {
+        "wdh": "8-12",
+        "kg": 61
+       }
+      ],
+      [
+       {
+        "wdh": "8-12",
+        "kg": 61
+       },
+       {
+        "wdh": "8-12",
+        "kg": 61
+       },
+       {
+        "wdh": "8-12",
+        "kg": 61
+       }
+      ],
+      [
+       {
+        "wdh": "8-12",
+        "kg": 64
+       },
+       {
+        "wdh": "8-12",
+        "kg": 64
+       },
+       {
+        "wdh": "8-12",
+        "kg": 64
+       }
+      ]
+     ]
     },
     {
      "id": "do-5",
@@ -361,7 +1509,92 @@
      "saetze": 3,
      "wdh": "12-15",
      "pause": 75,
-     "gewicht": 16
+     "ziele": [
+      {
+       "wdh": "12-15",
+       "kg": 16
+      },
+      {
+       "wdh": "12-15",
+       "kg": 16
+      },
+      {
+       "wdh": "12-15",
+       "kg": 16
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "12-15",
+        "kg": 16
+       },
+       {
+        "wdh": "12-15",
+        "kg": 16
+       },
+       {
+        "wdh": "12-15",
+        "kg": 16
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 16
+       },
+       {
+        "wdh": "12-15",
+        "kg": 16
+       },
+       {
+        "wdh": "12-15",
+        "kg": 16
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 17
+       },
+       {
+        "wdh": "12-15",
+        "kg": 17
+       },
+       {
+        "wdh": "12-15",
+        "kg": 17
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 17
+       },
+       {
+        "wdh": "12-15",
+        "kg": 17
+       },
+       {
+        "wdh": "12-15",
+        "kg": 17
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 18
+       },
+       {
+        "wdh": "12-15",
+        "kg": 18
+       },
+       {
+        "wdh": "12-15",
+        "kg": 18
+       }
+      ]
+     ]
     },
     {
      "id": "do-6",
@@ -369,7 +1602,68 @@
      "saetze": 2,
      "wdh": "12-15",
      "pause": 75,
-     "gewicht": 12
+     "ziele": [
+      {
+       "wdh": "12-15",
+       "kg": 12
+      },
+      {
+       "wdh": "12-15",
+       "kg": 12
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "12-15",
+        "kg": 12
+       },
+       {
+        "wdh": "12-15",
+        "kg": 12
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 12
+       },
+       {
+        "wdh": "12-15",
+        "kg": 12
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 14
+       },
+       {
+        "wdh": "12-15",
+        "kg": 14
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 14
+       },
+       {
+        "wdh": "12-15",
+        "kg": 14
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 14
+       },
+       {
+        "wdh": "12-15",
+        "kg": 14
+       }
+      ]
+     ]
     },
     {
      "id": "do-7",
@@ -377,7 +1671,68 @@
      "saetze": 2,
      "wdh": "12-15",
      "pause": 75,
-     "gewicht": 45
+     "ziele": [
+      {
+       "wdh": "12-15",
+       "kg": 45
+      },
+      {
+       "wdh": "12-15",
+       "kg": 45
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "12-15",
+        "kg": 45
+       },
+       {
+        "wdh": "12-15",
+        "kg": 45
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 45
+       },
+       {
+        "wdh": "12-15",
+        "kg": 45
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 48
+       },
+       {
+        "wdh": "12-15",
+        "kg": 48
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 48
+       },
+       {
+        "wdh": "12-15",
+        "kg": 48
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 50
+       },
+       {
+        "wdh": "12-15",
+        "kg": 50
+       }
+      ]
+     ]
     },
     {
      "id": "do-8",
@@ -385,7 +1740,7 @@
      "saetze": 3,
      "wdh": "10-12",
      "pause": 15,
-     "notiz": "Gewicht einpendeln · Superset mit Pushdown"
+     "notiz": "Superset A1, direkt weiter mit Pushdown · in W1 einpendeln · W2 gleich, W3 eine Stufe mehr, W4 gleich, W5 eine Stufe mehr"
     },
     {
      "id": "do-9",
@@ -393,8 +1748,93 @@
      "saetze": 3,
      "wdh": "10-12",
      "pause": 75,
-     "gewicht": 41,
-     "notiz": "Superset mit Preacher Curl"
+     "notiz": "Superset A2, nach Preacher Curl",
+     "ziele": [
+      {
+       "wdh": "10-12",
+       "kg": 41
+      },
+      {
+       "wdh": "10-12",
+       "kg": 41
+      },
+      {
+       "wdh": "10-12",
+       "kg": 41
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "10-12",
+        "kg": 41
+       },
+       {
+        "wdh": "10-12",
+        "kg": 41
+       },
+       {
+        "wdh": "10-12",
+        "kg": 41
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 41
+       },
+       {
+        "wdh": "10-12",
+        "kg": 41
+       },
+       {
+        "wdh": "10-12",
+        "kg": 41
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 43
+       },
+       {
+        "wdh": "10-12",
+        "kg": 43
+       },
+       {
+        "wdh": "10-12",
+        "kg": 43
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 43
+       },
+       {
+        "wdh": "10-12",
+        "kg": 43
+       },
+       {
+        "wdh": "10-12",
+        "kg": 43
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 45
+       },
+       {
+        "wdh": "10-12",
+        "kg": 45
+       },
+       {
+        "wdh": "10-12",
+        "kg": 45
+       }
+      ]
+     ]
     },
     {
      "id": "do-10",
@@ -402,8 +1842,69 @@
      "saetze": 2,
      "wdh": "10-12",
      "pause": 15,
-     "gewicht": 41,
-     "notiz": "Superset mit Overhead Extension"
+     "notiz": "Superset B1, direkt weiter mit Overhead Extension",
+     "ziele": [
+      {
+       "wdh": "10-12",
+       "kg": 41
+      },
+      {
+       "wdh": "10-12",
+       "kg": 41
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "10-12",
+        "kg": 41
+       },
+       {
+        "wdh": "10-12",
+        "kg": 41
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 41
+       },
+       {
+        "wdh": "10-12",
+        "kg": 41
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 43
+       },
+       {
+        "wdh": "10-12",
+        "kg": 43
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 43
+       },
+       {
+        "wdh": "10-12",
+        "kg": 43
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 45
+       },
+       {
+        "wdh": "10-12",
+        "kg": 45
+       }
+      ]
+     ]
     },
     {
      "id": "do-11",
@@ -411,8 +1912,69 @@
      "saetze": 2,
      "wdh": "10-12",
      "pause": 75,
-     "gewicht": 41,
-     "notiz": "Superset mit Hammer Kabel"
+     "notiz": "Superset B2, nach Hammer Kabel",
+     "ziele": [
+      {
+       "wdh": "10-12",
+       "kg": 41
+      },
+      {
+       "wdh": "10-12",
+       "kg": 41
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "10-12",
+        "kg": 41
+       },
+       {
+        "wdh": "10-12",
+        "kg": 41
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 41
+       },
+       {
+        "wdh": "10-12",
+        "kg": 41
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 43
+       },
+       {
+        "wdh": "10-12",
+        "kg": 43
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 43
+       },
+       {
+        "wdh": "10-12",
+        "kg": 43
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 45
+       },
+       {
+        "wdh": "10-12",
+        "kg": 45
+       }
+      ]
+     ]
     }
    ]
   },
@@ -426,21 +1988,110 @@
      "saetze": 3,
      "wdh": "3-4",
      "pause": 180,
-     "notiz": "Top-Satz + 2 Back-offs · Aufwärmen: 60 kg x 3, 80 kg x 2, 100 kg x 1, 115 kg x 1 · Top-Satz 4 Wdh. geschafft: +2,5-5 kg",
+     "notiz": "Top-Satz 1 x 3-4 + 2 x 5 Back-offs · Aufwärmen: 60 kg x 3, 80 kg x 2, 100 kg x 1, 120 kg x 1 · Top-Satz 4 Wdh. geschafft: +2,5-5 kg",
      "ziele": [
       {
        "wdh": "3-4",
-       "kg": 125,
+       "kg": 132.5,
        "pause": 210
       },
       {
        "wdh": "5",
-       "kg": 112.5
+       "kg": 120,
+       "pause": 180
       },
       {
        "wdh": "5",
-       "kg": 112.5
+       "kg": 120,
+       "pause": 180
       }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "3-4",
+        "kg": 132.5,
+        "pause": 210
+       },
+       {
+        "wdh": "5",
+        "kg": 120,
+        "pause": 180
+       },
+       {
+        "wdh": "5",
+        "kg": 120,
+        "pause": 180
+       }
+      ],
+      [
+       {
+        "wdh": "3-4",
+        "kg": 135,
+        "pause": 210
+       },
+       {
+        "wdh": "5",
+        "kg": 120,
+        "pause": 180
+       },
+       {
+        "wdh": "5",
+        "kg": 120,
+        "pause": 180
+       }
+      ],
+      [
+       {
+        "wdh": "3-4",
+        "kg": 135,
+        "pause": 210
+       },
+       {
+        "wdh": "5",
+        "kg": 122.5,
+        "pause": 180
+       },
+       {
+        "wdh": "5",
+        "kg": 122.5,
+        "pause": 180
+       }
+      ],
+      [
+       {
+        "wdh": "3-4",
+        "kg": 137.5,
+        "pause": 210
+       },
+       {
+        "wdh": "5",
+        "kg": 122.5,
+        "pause": 180
+       },
+       {
+        "wdh": "5",
+        "kg": 122.5,
+        "pause": 180
+       }
+      ],
+      [
+       {
+        "wdh": "3-4",
+        "kg": 140,
+        "pause": 210
+       },
+       {
+        "wdh": "5",
+        "kg": 125,
+        "pause": 180
+       },
+       {
+        "wdh": "5",
+        "kg": 125,
+        "pause": 180
+       }
+      ]
      ]
     },
     {
@@ -448,9 +2099,93 @@
      "name": "Beinpresse tief",
      "saetze": 3,
      "wdh": "10-12",
-     "pause": 120,
-     "gewicht": 180,
-     "notiz": "180-200 kg"
+     "pause": 150,
+     "ziele": [
+      {
+       "wdh": "10-12",
+       "kg": 250
+      },
+      {
+       "wdh": "10-12",
+       "kg": 250
+      },
+      {
+       "wdh": "10-12",
+       "kg": 250
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "10-12",
+        "kg": 250
+       },
+       {
+        "wdh": "10-12",
+        "kg": 250
+       },
+       {
+        "wdh": "10-12",
+        "kg": 250
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 255
+       },
+       {
+        "wdh": "10-12",
+        "kg": 255
+       },
+       {
+        "wdh": "10-12",
+        "kg": 255
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 260
+       },
+       {
+        "wdh": "10-12",
+        "kg": 260
+       },
+       {
+        "wdh": "10-12",
+        "kg": 260
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 265
+       },
+       {
+        "wdh": "10-12",
+        "kg": 265
+       },
+       {
+        "wdh": "10-12",
+        "kg": 265
+       }
+      ],
+      [
+       {
+        "wdh": "10-12",
+        "kg": 265
+       },
+       {
+        "wdh": "10-12",
+        "kg": 265
+       },
+       {
+        "wdh": "10-12",
+        "kg": 265
+       }
+      ]
+     ]
     },
     {
      "id": "sa-3",
@@ -458,8 +2193,69 @@
      "saetze": 2,
      "wdh": "8-10 pro Seite",
      "pause": 90,
-     "gewicht": 14,
-     "notiz": "pro Hand"
+     "notiz": "pro Hand",
+     "ziele": [
+      {
+       "wdh": "8-10 pro Seite",
+       "kg": 14
+      },
+      {
+       "wdh": "8-10 pro Seite",
+       "kg": 14
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "8-10 pro Seite",
+        "kg": 14
+       },
+       {
+        "wdh": "8-10 pro Seite",
+        "kg": 14
+       }
+      ],
+      [
+       {
+        "wdh": "8-10 pro Seite",
+        "kg": 14
+       },
+       {
+        "wdh": "8-10 pro Seite",
+        "kg": 14
+       }
+      ],
+      [
+       {
+        "wdh": "8-10 pro Seite",
+        "kg": 16
+       },
+       {
+        "wdh": "8-10 pro Seite",
+        "kg": 16
+       }
+      ],
+      [
+       {
+        "wdh": "8-10 pro Seite",
+        "kg": 16
+       },
+       {
+        "wdh": "8-10 pro Seite",
+        "kg": 16
+       }
+      ],
+      [
+       {
+        "wdh": "8-10 pro Seite",
+        "kg": 16
+       },
+       {
+        "wdh": "8-10 pro Seite",
+        "kg": 16
+       }
+      ]
+     ]
     },
     {
      "id": "sa-4",
@@ -467,7 +2263,7 @@
      "saetze": 2,
      "wdh": "10-12",
      "pause": 75,
-     "notiz": "Gewicht einpendeln · ersetzt die Hüftstreckung"
+     "notiz": "in W1 einpendeln · W2 gleich, W3 eine Stufe mehr, W4 gleich, W5 eine Stufe mehr"
     },
     {
      "id": "sa-5",
@@ -475,7 +2271,116 @@
      "saetze": 4,
      "wdh": "12-15",
      "pause": 75,
-     "gewicht": 50
+     "ziele": [
+      {
+       "wdh": "12-15",
+       "kg": 50
+      },
+      {
+       "wdh": "12-15",
+       "kg": 50
+      },
+      {
+       "wdh": "12-15",
+       "kg": 50
+      },
+      {
+       "wdh": "12-15",
+       "kg": 50
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "12-15",
+        "kg": 50
+       },
+       {
+        "wdh": "12-15",
+        "kg": 50
+       },
+       {
+        "wdh": "12-15",
+        "kg": 50
+       },
+       {
+        "wdh": "12-15",
+        "kg": 50
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 50
+       },
+       {
+        "wdh": "12-15",
+        "kg": 50
+       },
+       {
+        "wdh": "12-15",
+        "kg": 50
+       },
+       {
+        "wdh": "12-15",
+        "kg": 50
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 52.5
+       },
+       {
+        "wdh": "12-15",
+        "kg": 52.5
+       },
+       {
+        "wdh": "12-15",
+        "kg": 52.5
+       },
+       {
+        "wdh": "12-15",
+        "kg": 52.5
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 52.5
+       },
+       {
+        "wdh": "12-15",
+        "kg": 52.5
+       },
+       {
+        "wdh": "12-15",
+        "kg": 52.5
+       },
+       {
+        "wdh": "12-15",
+        "kg": 52.5
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 55
+       },
+       {
+        "wdh": "12-15",
+        "kg": 55
+       },
+       {
+        "wdh": "12-15",
+        "kg": 55
+       },
+       {
+        "wdh": "12-15",
+        "kg": 55
+       }
+      ]
+     ]
     },
     {
      "id": "sa-6",
@@ -483,7 +2388,92 @@
      "saetze": 3,
      "wdh": "12-15",
      "pause": 60,
-     "gewicht": 40
+     "ziele": [
+      {
+       "wdh": "12-15",
+       "kg": 40
+      },
+      {
+       "wdh": "12-15",
+       "kg": 40
+      },
+      {
+       "wdh": "12-15",
+       "kg": 40
+      }
+     ],
+     "wochen": [
+      [
+       {
+        "wdh": "12-15",
+        "kg": 40
+       },
+       {
+        "wdh": "12-15",
+        "kg": 40
+       },
+       {
+        "wdh": "12-15",
+        "kg": 40
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 40
+       },
+       {
+        "wdh": "12-15",
+        "kg": 40
+       },
+       {
+        "wdh": "12-15",
+        "kg": 40
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 45
+       },
+       {
+        "wdh": "12-15",
+        "kg": 45
+       },
+       {
+        "wdh": "12-15",
+        "kg": 45
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 45
+       },
+       {
+        "wdh": "12-15",
+        "kg": 45
+       },
+       {
+        "wdh": "12-15",
+        "kg": 45
+       }
+      ],
+      [
+       {
+        "wdh": "12-15",
+        "kg": 45
+       },
+       {
+        "wdh": "12-15",
+        "kg": 45
+       },
+       {
+        "wdh": "12-15",
+        "kg": 45
+       }
+      ]
+     ]
     }
    ]
   },
