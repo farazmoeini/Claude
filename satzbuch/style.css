@@ -186,6 +186,8 @@ body.im-training.mit-timer { padding-bottom: calc(124px + env(safe-area-inset-bo
 /* ---------- Training ---------- */
 .tr-kopf { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 2px 0 10px; }
 .tr-status { display: flex; align-items: baseline; gap: 10px; }
+.tr-status { flex-wrap: wrap; }
+.tr-wochen-notiz { flex-basis: 100%; color: var(--akzent-ink); font-size: 0.85rem; }
 .tr-uhr { font: 800 2.1rem/1 var(--schrift-zahl); font-variant-numeric: tabular-nums; }
 .uebung { padding: 20px 0 16px; border-top: 1px solid var(--linie); }
 .uebung:first-of-type { border-top: 0; padding-top: 6px; }
