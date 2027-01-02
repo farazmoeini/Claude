@@ -23,6 +23,17 @@
     "automatisch": true
   },
   {
+    "datei": "kraft2.json",
+    "id": "kraftblock-2",
+    "version": 1,
+    "name": "Kraft 2",
+    "beschreibung": "Kraftblock 2 · 8.2.-4.4.2027 · 7 Trainingswochen W1-W7 + Testwoche · Mo Bench · Di Kniebeuge · Do Pause-Bench + Zug · Sa Deadlift · Version 1",
+    "namen": [
+      "Kraftblock 2"
+    ],
+    "automatisch": true
+  },
+  {
     "datei": "beispiel-ppl.json",
     "name": "Beispiel: Push / Pull / Beine",
     "beschreibung": "3 Tage, klassische Aufteilung. Zum Ausprobieren oder als Vorlage."

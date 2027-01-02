@@ -132,7 +132,8 @@ export function createStore(storage = globalThis.localStorage) {
       const plan = store.plan(planId);
       const tag = plan?.tage.find((t) => t.id === tagId);
       if (!tag) throw new Error("Trainingstag nicht gefunden");
-      const w = plan.wochen > 1 ? woche : null;
+      // Tage ohne Wochenwerte (z. B. Testtage) laufen ohne Blockwoche.
+      const w = plan.wochen > 1 && tag.uebungen.some((u) => u.wochen?.length) ? woche : null;
       state.aktiv = {
         id: uid(),
         planId,
@@ -142,7 +143,10 @@ export function createStore(storage = globalThis.localStorage) {
         ende: null,
         timer: null,
         woche: w,
-        eintraege: tag.uebungen.map((u) => store._neuerEintrag(u, w || 1, planId)),
+        // Blockplan: eine leere Wochenliste heisst, die Übung entfällt in dieser Woche.
+        eintraege: tag.uebungen
+          .filter((u) => !(w && Array.isArray(u.wochen) && Array.isArray(u.wochen[w - 1]) && u.wochen[w - 1].length === 0))
+          .map((u) => store._neuerEintrag(u, w || 1, planId)),
       };
       store.save();
       return state.aktiv;
@@ -160,7 +164,8 @@ export function createStore(storage = globalThis.localStorage) {
         // Block: der Plan gibt das Gewicht der Woche vor. Sonst zählt, was du letztes Mal gemacht hast.
         const vorlage = block ? null : letzte?.[i] ?? (z ? null : letzte?.[letzte.length - 1] ?? null);
         saetze.push({
-          kg: vorlage ? vorlage.kg : z?.kg ?? u.gewicht ?? null,
+          // Block ohne Plan-Gewicht (einpendeln, „K“, „+1“): das zuletzt eingetragene Gewicht vorschlagen.
+          kg: vorlage ? vorlage.kg : z?.kg ?? u.gewicht ?? (block ? letzte?.[i]?.kg ?? letzte?.[letzte.length - 1]?.kg ?? null : null),
           wdh: vorlage ? vorlage.wdh : ersteZahl(z?.wdh ?? u.wdh),
           ziel: z ? { wdh: z.wdh, ...(z.kg != null ? { kg: z.kg } : {}) } : null,
           pause: z?.pause ?? null,
